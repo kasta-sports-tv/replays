@@ -41,7 +41,7 @@ if(streamUrl&&typeof Playerjs!=="undefined"){
   new Playerjs({id:"player",file:streamUrl,autoplay:0,lang:"en"});
   const playerEl=document.getElementById("player");
   let started=false;
-  const ready=()=>{if(started)return;started=true;setTimeout(hideLoading,6000);};
+  const ready=()=>{if(started)return;started=true;setTimeout(hideLoading,5000);};
   playerEl.addEventListener("playing",ready,true);
   playerEl.addEventListener("canplay",ready,true);
   setTimeout(hideLoading,12000);
