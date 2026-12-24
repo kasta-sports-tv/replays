@@ -163,7 +163,7 @@ function safeUrl(value){try{const u=new URL(value);return ["https:","http:"].inc
 function clock(){const d=new Date();document.getElementById("kyivClock").textContent=new Intl.DateTimeFormat("uk-UA",{timeZone:"Europe/Kyiv",hour:"2-digit",minute:"2-digit"}).format(d);document.getElementById("todayLabel").textContent=new Intl.DateTimeFormat("uk-UA",{timeZone:"Europe/Kyiv",day:"numeric",month:"long"}).format(d);}
 clock();setInterval(clock,1000);
 function logo(parent,league){const el=document.createElement("span");el.className="filter-fallback";el.textContent=league?league.split(/\s+/).map(w=>w[0]).join("").slice(0,3).toUpperCase():"★";parent.append(el);}
-function leagueOf(m){return String(m.league||"Інша ліга");}
+function leagueOf(m){return String(m.league||"Інша ліга").replace(/^(Coupe de France)\s*[-–—]\s*(?:\d+\/\d+|\d+(?:st|nd|rd|th)\s+Finals?|Finals?)$/i,"$1");}
 function buildFilters(){
  const available=[...new Set(allMatches.map(leagueOf))];
  const rank=s=>{const i=LEAGUES.indexOf(leagueInfo(s));return i<0?999:i;};
