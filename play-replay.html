@@ -38,10 +38,27 @@ function hideLoading(){if(hidden)return;hidden=true;img.style.opacity="0";spinne
 <script>
 if(streamUrl&&typeof Playerjs!=="undefined"){
  try{
-  new Playerjs({id:"player",file:streamUrl,poster:poster,autoplay:0,lang:"en"});
-  setTimeout(hideLoading,3000);
+  new Playerjs({id:"player",file:streamUrl,autoplay:0,lang:"en"});
+  const playerEl=document.getElementById("player");
+  let started=false;
+  const ready=()=>{if(started)return;started=true;setTimeout(hideLoading,6000);};
+  playerEl.addEventListener("playing",ready,true);
+  playerEl.addEventListener("canplay",ready,true);
+  setTimeout(hideLoading,12000);
  }catch(e){console.error(e);hideLoading();}
 }else{hideLoading();}
+</script>
+<script>
+function orientFullscreen(){
+ const full=!!(document.fullscreenElement||document.webkitFullscreenElement);
+ if(full && screen.orientation && screen.orientation.lock){
+  screen.orientation.lock("landscape").catch(()=>{});
+ }else if(!full && screen.orientation && screen.orientation.unlock){
+  try{screen.orientation.unlock();}catch(_){}
+ }
+}
+document.addEventListener("fullscreenchange",orientFullscreen);
+document.addEventListener("webkitfullscreenchange",orientFullscreen);
 </script>
 </body>
 </html>
