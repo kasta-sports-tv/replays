@@ -1,5 +1,2189 @@
 {
-  "updatedAt": null,
-  "count": 0,
-  "matches": []
+  "updatedAt": "2026-12-24T14:04:05Z",
+  "count": 121,
+  "matches": [
+    {
+      "id": "17074",
+      "title": "Athletic Club vs Real Betis",
+      "homeTeam": "Athletic Club",
+      "awayTeam": "Real Betis",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/17074.png",
+      "matchDate": "2026-12-21T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/athletic-club-vs-real-betis-17074.html",
+      "players": [
+        {
+          "id": "20333",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/QFbUb3z58yseCPgOKqEZwvfR9QeWxON4/master.m3u8?token=7b92d8e39a955394d7724d86b30b91b4-1798148421-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-81fc3e1853cc9faa7b813127ba114d81ffd3d705cd295ba3f15ae3c516501d29"
+        }
+      ],
+      "foundAt": "2026-12-24T14:04:53Z"
+    },
+    {
+      "id": "17073",
+      "title": "Chelsea vs Aston Villa",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/17073.png",
+      "matchDate": "2026-12-21T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/chelsea-vs-aston-villa-17073.html",
+      "players": [
+        {
+          "id": "20337",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/X6K9tnvPn4gOhvqaF7hfTFQed2RmxXUG/master.m3u8?token=8a49fbab8c9ab210c56ffe0652006d28-1798148408-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-e818d9f81a2fc730330eae96c35e8f7ba83cefacc9cb1d5b69e11319dd61e289"
+        }
+      ],
+      "foundAt": "2026-12-24T14:04:58Z"
+    },
+    {
+      "id": "15123",
+      "title": "Deportivo A Coruña vs Real Madrid",
+      "homeTeam": "Deportivo A Coruña",
+      "awayTeam": "Real Madrid",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/15123.png",
+      "matchDate": "2026-12-20T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/deportivo-a-coruna-vs-real-madrid-15123.html",
+      "players": [
+        {
+          "id": "20319",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/c4TdovqUuvpwlDarkkbTODXfqQXcGHmP/master.m3u8?token=497fcf93e5d2b6dcbc93ff4b1848cd9b-1798148435-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-0ceafc5468a71fe1b7c536e5c2964a26170a4d662979ec20c7f87f050e7ac3ca"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:03Z"
+    },
+    {
+      "id": "15125",
+      "title": "Atalanta vs Napoli",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Napoli",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/15125.png",
+      "matchDate": "2026-12-20T06:45:00Z",
+      "sourceUrl": "https://soccerfull.net/atalanta-vs-napoli-15125.html",
+      "players": [
+        {
+          "id": "20303",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/hajaszG16bXss2PLToDxnfLmllmU01KC/master.m3u8?token=9ff2e762d31019f7be4f2f839e6a9f21-1798148490-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-5c08ee13b2c2b68468d1b866b20115c845d6829bf8f935aceae1fe216cc622ad"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:09Z"
+    },
+    {
+      "id": "15122",
+      "title": "Getafe vs Levante",
+      "homeTeam": "Getafe",
+      "awayTeam": "Levante",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/15122.png",
+      "matchDate": "2026-12-20T04:30:00Z",
+      "sourceUrl": "https://soccerfull.net/getafe-vs-levante-15122.html",
+      "players": [
+        {
+          "id": "20315",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/4mvnBB03xCS0Bo3sBVcS1FWIz44aixJv/master.m3u8?token=f6c92bc7b897a85f5f0fc8f5c605e9de-1798148449-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-54cc686379cdc19b192d9c65646c6fc611d521e4c5460826664272baef655f5b"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:16Z"
+    },
+    {
+      "id": "15121",
+      "title": "Deportivo Alavés vs Elche",
+      "homeTeam": "Deportivo Alavés",
+      "awayTeam": "Elche",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/15121.png",
+      "matchDate": "2026-12-20T04:30:00Z",
+      "sourceUrl": "https://soccerfull.net/deportivo-alaves-vs-elche-15121.html",
+      "players": [
+        {
+          "id": "20311",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/2IeizF43nowWGzPZdGc4O3pSEZDVtucM/master.m3u8?token=cfce905f39e9b0ed36e773117e1c0fb5-1798148463-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d40a6a2f4ecdab5a739b8185ba5915f40b40be3a7a60d572739f51eed8941d26"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:21Z"
+    },
+    {
+      "id": "15124",
+      "title": "Genoa vs Udinese",
+      "homeTeam": "Genoa",
+      "awayTeam": "Udinese",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/15124.png",
+      "matchDate": "2026-12-20T04:00:00Z",
+      "sourceUrl": "https://soccerfull.net/genoa-vs-udinese-15124.html",
+      "players": [
+        {
+          "id": "20307",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/VPq2eEOoZk7MsB7811dvMCnD22ZCrpLx/master.m3u8?token=5b8e91a622ae8d4b03a4b20f7b6cc098-1798148476-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-dce494c48d58af814955383842fbd73378cee3fced574366a9d537751f9924f9"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:26Z"
+    },
+    {
+      "id": "12096",
+      "title": "Arsenal vs Manchester United",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Manchester United",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/12096.png",
+      "matchDate": "2026-12-20T03:30:00Z",
+      "sourceUrl": "https://soccerfull.net/arsenal-vs-manchester-united-12096.html",
+      "players": [
+        {
+          "id": "20299",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/bke6bwexl85LrLD1W8f2GNr1tT7xAXjo/master.m3u8?token=603848842d571868663aa7348aea16e5-1798148503-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-923cf5e032fd312bb28fe6967bf898b3765570bcbf8962532b6e2a7a408d3bf0"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:33Z"
+    },
+    {
+      "id": "12100",
+      "title": "Celta Vigo vs Atlético Madrid",
+      "homeTeam": "Celta Vigo",
+      "awayTeam": "Atlético Madrid",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/12100.png",
+      "matchDate": "2026-12-20T02:15:00Z",
+      "sourceUrl": "https://soccerfull.net/celta-vigo-vs-atletico-madrid-12100.html",
+      "players": [
+        {
+          "id": "20295",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/a1jZyjUUk3DJh2loKygHlUoVCwNACcE0/master.m3u8?token=a1082d6ebaead18ad7c643a0b50d34a7-1798148517-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-526c0ee368dfe64c7427474e554c1c637b4fe4e999908e7d95b5eeb03ee1ea4c"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:38Z"
+    },
+    {
+      "id": "12105",
+      "title": "Venezia vs Monza",
+      "homeTeam": "Venezia",
+      "awayTeam": "Monza",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/12105.png",
+      "matchDate": "2026-12-20T01:00:00Z",
+      "sourceUrl": "https://soccerfull.net/venezia-vs-monza-12105.html",
+      "players": [
+        {
+          "id": "20290",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/pAmVq3izY6f8WPEFe1O7N0mxT9A5PdgY/master.m3u8?token=1e346ec6e7bc991919b0dc7589d0d6a6-1798148544-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-bdb6e063e3a9add345d1d00bda1fe5dea48011d024a5463015d052e2f6773108"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:45Z"
+    },
+    {
+      "id": "12104",
+      "title": "Torino vs Cagliari",
+      "homeTeam": "Torino",
+      "awayTeam": "Cagliari",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/12104.png",
+      "matchDate": "2026-12-20T01:00:00Z",
+      "sourceUrl": "https://soccerfull.net/torino-vs-cagliari-12104.html",
+      "players": [
+        {
+          "id": "20292",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/qi0kNZ2HDhvEHHpRJbbVen8d37nOsu1n/master.m3u8?token=f36850e82c2a9e1a80e394e06ca01c38-1798148531-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d3e71d311cc690a3e5827da226cb31fea7f205e8e105db1b6fa6449b674f2458"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:51Z"
+    },
+    {
+      "id": "12095",
+      "title": "Sunderland vs Crystal Palace",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Crystal Palace",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/12095.png",
+      "matchDate": "2026-12-20T01:00:00Z",
+      "sourceUrl": "https://soccerfull.net/sunderland-vs-crystal-palace-12095.html",
+      "players": [
+        {
+          "id": "20279",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/LcAkNJxs7iSVwrD9cFth2XtwnMihqlZJ/master.m3u8?token=94a21ee0b49712f373b15e5f03b890d5-1798148571-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-9511d3a5c50ad58c64d6e5f9998a08c77b65e196588ac030044589bfa6b4f89d"
+        }
+      ],
+      "foundAt": "2026-12-24T14:05:56Z"
+    },
+    {
+      "id": "12094",
+      "title": "Nottingham Forest vs Everton",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Everton",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/12094.png",
+      "matchDate": "2026-12-20T01:00:00Z",
+      "sourceUrl": "https://soccerfull.net/nottingham-forest-vs-everton-12094.html",
+      "players": [
+        {
+          "id": "20283",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/ng3cABuatDnZLpZvu4zC1IGIMDqr4OVz/master.m3u8?token=37e190d668a60a0eeed931fa0d686858-1798148558-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-dba8810a59e32950b5c3bf5387b4fb1bda4cd8b65f1276d880826d4736e978a9"
+        }
+      ],
+      "foundAt": "2026-12-24T14:06:01Z"
+    },
+    {
+      "id": "12093",
+      "title": "Brighton & Hove Albion vs Ipswich Town",
+      "homeTeam": "Brighton & Hove Albion",
+      "awayTeam": "Ipswich Town",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/12093.png",
+      "matchDate": "2026-12-20T01:00:00Z",
+      "sourceUrl": "https://soccerfull.net/brighton-hove-albion-vs-ipswich-town-12093.html",
+      "players": [
+        {
+          "id": "20275",
+          "type": "Full Match in ru",
+          "m3u8": "https://s9-s1001604.97bf1.com/hls/LIbpjrSM0rynbAG20s6LTOClul2gPnFf/master.m3u8?token=74e9c80b76920ca76f8d17815d9ec1f9-1798148585-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-b1d1fed4138933c5cedf07a90e4778ad76fd09878d71f36bd7709f820d10c052"
+        }
+      ],
+      "foundAt": "2026-12-24T14:06:06Z"
+    },
+    {
+      "id": "12099",
+      "title": "Rayo Vallecano vs Málaga",
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Málaga",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/12099.png",
+      "matchDate": "2026-12-20T00:00:00Z",
+      "sourceUrl": "https://soccerfull.net/rayo-vallecano-vs-malaga-12099.html",
+      "players": [
+        {
+          "id": "20271",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/4g6ocfPComZcAH25H3FUhAwx8PWI6DuQ/master.m3u8?token=3e59127e74df4bc82ae470bbad21f1e5-1798148599-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-b5866e8a7af353bfac463f7c3c9050575b87f84923021ffe3d0fda2f3653d8fc"
+        }
+      ],
+      "foundAt": "2026-12-24T14:06:12Z"
+    },
+    {
+      "id": "12103",
+      "title": "Fiorentina vs Bologna",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Bologna",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/12103.png",
+      "matchDate": "2026-12-19T22:30:00Z",
+      "sourceUrl": "https://soccerfull.net/fiorentina-vs-bologna-12103.html",
+      "players": [
+        {
+          "id": "20267",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/XhAalp75zgvJAH7TomFKocgX3H9kK8Wy/master.m3u8?token=e373e989b4c6d44c05ba22281fa3eb89-1798148612-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-4c42fea039a26485713b2bf9e5b8eb78bcfa823c955793cafc1281439777810b"
+        }
+      ],
+      "foundAt": "2026-12-24T14:06:17Z"
+    },
+    {
+      "id": "12111",
+      "title": "Saint Pierre Milizac vs Paris Saint-Germain",
+      "homeTeam": "Saint Pierre Milizac",
+      "awayTeam": "Paris Saint-Germain",
+      "league": "Coupe de France - 32nd Finals",
+      "poster": "https://soccerfull.net/imgs/12111.png",
+      "matchDate": "2026-12-19T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/saint-pierre-milizac-vs-paris-saint-germain-12111.html",
+      "players": [
+        {
+          "id": "20243",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/2IEVcBPSpWY1Un3ucEavkJejkPp4Yu4R/master.m3u8?token=2227c179358c9c21b241484abf258a4d-1798148667-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-72fdaab490ceb0d5254248754287fa74fa6e8f0e5f0cfd02748d30c08e1d14b8"
+        }
+      ],
+      "foundAt": "2026-12-24T14:06:22Z"
+    },
+    {
+      "id": "12098",
+      "title": "Barcelona vs Real Sociedad",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Real Sociedad",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/12098.png",
+      "matchDate": "2026-12-19T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/barcelona-vs-real-sociedad-12098.html",
+      "players": [
+        {
+          "id": "20236",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/FNc1lkXySzUXGWiv24l7YqHYAaauX56x/master.m3u8?token=b0c6a78638388d34a161e66cf69f38e3-1798148694-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-1c4349a688c6faa87b7caf8b328f192845ddf0d1673138ba12cff9478e67682f"
+        }
+      ],
+      "foundAt": "2026-12-24T14:06:27Z"
+    },
+    {
+      "id": "12102",
+      "title": "Roma vs Juventus",
+      "homeTeam": "Roma",
+      "awayTeam": "Juventus",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/12102.png",
+      "matchDate": "2026-12-19T06:45:00Z",
+      "sourceUrl": "https://soccerfull.net/roma-vs-juventus-12102.html",
+      "players": [
+        {
+          "id": "20230",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/hyNr5VbAUJPAqxAKhwuIRe5f17zSEYEt/master.m3u8?token=a2be5be5958cbd4166cd0c002e2b3e7b-1798148721-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-03e8b7e39287513d582098e3b4e8e544d4b1575b9dfba13f3622b1442f7748ad"
+        }
+      ],
+      "foundAt": "2026-12-24T14:06:32Z"
+    },
+    {
+      "id": "12097",
+      "title": "Osasuna vs Villarreal",
+      "homeTeam": "Osasuna",
+      "awayTeam": "Villarreal",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/12097.png",
+      "matchDate": "2026-12-19T04:30:00Z",
+      "sourceUrl": "https://soccerfull.net/osasuna-vs-villarreal-12097.html",
+      "players": [
+        {
+          "id": "20219",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/65Xax88NnMVfsIA6OdGJzLzR7BrezlcK/master.m3u8?token=d781a4134a137688e825977256466e51-1798148762-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-e691eabde4aeb20c0b45ba588ccd040e8b75c27fe00273448acecf66822674eb"
+        }
+      ],
+      "foundAt": "2026-12-24T14:14:41Z"
+    },
+    {
+      "id": "12092",
+      "title": "Liverpool vs Tottenham Hotspur",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Tottenham Hotspur",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/12092.png",
+      "matchDate": "2026-12-19T04:30:00Z",
+      "sourceUrl": "https://soccerfull.net/liverpool-vs-tottenham-hotspur-12092.html",
+      "players": [
+        {
+          "id": "20239",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/KVGlWEKdWmzjCb7XuPj3Gr8BttT1aYfW/master.m3u8?token=86face70c893c02a68f7e115d462402f-1798148681-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-f80165fef7abb307996ca4bb9424f19d3d17d7b8d0d9b2f063ba5fa71e074180"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:08Z"
+    },
+    {
+      "id": "12101",
+      "title": "Milan vs Como",
+      "homeTeam": "Milan",
+      "awayTeam": "Como",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/12101.png",
+      "matchDate": "2026-12-19T04:00:00Z",
+      "sourceUrl": "https://soccerfull.net/milan-vs-como-12101.html",
+      "players": [
+        {
+          "id": "20223",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/1uc5tCGRsLksAneob1WKjPLewff3dRV4/master.m3u8?token=4e70ccb6a0aa3cdf599c6d7c2b3fef06-1798148748-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-7e0791483e03f926a6966ab1a79698841fab069cf72e1d3774a2b850a172aa6b"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:12Z"
+    },
+    {
+      "id": "7583",
+      "title": "Valencia vs Espanyol",
+      "homeTeam": "Valencia",
+      "awayTeam": "Espanyol",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/7583.png",
+      "matchDate": "2026-12-19T02:15:00Z",
+      "sourceUrl": "https://soccerfull.net/valencia-vs-espanyol-7583.html",
+      "players": [
+        {
+          "id": "20214",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/3YJgNUNYLa51uAMDtZuzG3y7XKudEYEh/master.m3u8?token=cef6513014200db623fcc3944ee046af-1798148789-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-7115fe804e0487cb34aebb30d0c374fe858c08490b725fce7eef4b91a90745e1"
+        }
+      ],
+      "foundAt": "2026-12-24T14:14:47Z"
+    },
+    {
+      "id": "7581",
+      "title": "Manchester City vs Hull City",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Hull City",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/7581.png",
+      "matchDate": "2026-12-19T02:00:00Z",
+      "sourceUrl": "https://soccerfull.net/manchester-city-vs-hull-city-7581.html",
+      "players": [
+        {
+          "id": "20208",
+          "type": "Full Match in ru",
+          "m3u8": "https://s13-s501690.s1q2105.com/hls/m6lfaMVWRJo4Tpk5DEmxYqChewnSTFVV/master.m3u8?token=0da1c1de646e13fd1408b1c371ed2d10-1798148817-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d78260e75e0907932013e3e5e0f86e8c99dd600905ba8159d316f185f751d7f0"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:14Z"
+    },
+    {
+      "id": "7580",
+      "title": "Leeds United vs Fulham",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Fulham",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/7580.png",
+      "matchDate": "2026-12-19T02:00:00Z",
+      "sourceUrl": "https://soccerfull.net/leeds-united-vs-fulham-7580.html",
+      "players": [
+        {
+          "id": "20205",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/jL2wkzGA9ewTGBAVQTyZ1x4QLw7zAZ2n/master.m3u8?token=0358136497240c6b7254793512c86671-1798148844-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-7cc53517ae86e072eebd4469af1b7d01fa2dee97440ab66982e45b76124d189d"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:19Z"
+    },
+    {
+      "id": "7579",
+      "title": "AFC Bournemouth vs Coventry City",
+      "homeTeam": "AFC Bournemouth",
+      "awayTeam": "Coventry City",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/7579.png",
+      "matchDate": "2026-12-19T02:00:00Z",
+      "sourceUrl": "https://soccerfull.net/afc-bournemouth-vs-coventry-city-7579.html",
+      "players": [
+        {
+          "id": "20203",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/MEWoJzBMhMJbtiiw7QILLEFZD2rwLAQ3/master.m3u8?token=dfe07202591d4c58f3f51ebbaed7ea0d-1798148857-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-26fb9f0fbb7696e61b1831ddb60e1a9abaadd95f74255bd78cd176c0586f4195"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:24Z"
+    },
+    {
+      "id": "7604",
+      "title": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "Eintracht Frankfurt",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/7604.png",
+      "matchDate": "2026-12-19T01:30:00Z",
+      "sourceUrl": "https://soccerfull.net/bayer-leverkusen-vs-eintracht-frankfurt-7604.html",
+      "players": [
+        {
+          "id": "20207",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/7GcaTuwPYZAIUk0KshmWXwBsC81G3XXJ/master.m3u8?token=bd7b5e2c4a3cafdb7b411badd4376758-1798148830-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d21cf964e5edca553aef496e12306fa911f82b2e0310fc52b508a644f970307f"
+        }
+      ],
+      "foundAt": "2026-12-24T14:07:25Z"
+    },
+    {
+      "id": "7586",
+      "title": "Sassuolo vs Parma",
+      "homeTeam": "Sassuolo",
+      "awayTeam": "Parma",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/7586.png",
+      "matchDate": "2026-12-19T01:00:00Z",
+      "sourceUrl": "https://soccerfull.net/sassuolo-vs-parma-7586.html",
+      "players": [
+        {
+          "id": "20211",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/aBdoIvw1X2nIwuNvhQNWGn9YbagTyaiK/master.m3u8?token=7d3216474c8b866f71462a1d289c2290-1798148803-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-99f9d7feb413b85fdf77fec84959d0a738b8f3f711b499a878a31b26c1e95072"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:17Z"
+    },
+    {
+      "id": "7582",
+      "title": "Sevilla vs Racing Santander",
+      "homeTeam": "Sevilla",
+      "awayTeam": "Racing Santander",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/7582.png",
+      "matchDate": "2026-12-19T00:00:00Z",
+      "sourceUrl": "https://soccerfull.net/sevilla-vs-racing-santander-7582.html",
+      "players": [
+        {
+          "id": "20187",
+          "type": "Full Match in ru",
+          "m3u8": "https://s13-s501690.s1q2105.com/hls/kI9vsxrigkvqaP5Fu1FgbRkvv8AY6dqx/master.m3u8?token=b05999d36346d428a1910a4b75e07bc0-1798148898-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d010f285251b023820491cc73fbd464d3d3a4c0bff08c9b23a663af9db538556"
+        }
+      ],
+      "foundAt": "2026-12-24T14:14:52Z"
+    },
+    {
+      "id": "7578",
+      "title": "Brentford vs Newcastle United",
+      "homeTeam": "Brentford",
+      "awayTeam": "Newcastle United",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/7578.png",
+      "matchDate": "2026-12-18T23:30:00Z",
+      "sourceUrl": "https://soccerfull.net/brentford-vs-newcastle-united-7578.html",
+      "players": [
+        {
+          "id": "20183",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/sLRX5WF3czl3EVWUO5wH2oXMW9cWfKF6/master.m3u8?token=d41b2d2a5a7319f0f23b823a486dac4e-1798148912-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-1a1237e1947acf4deeb7b07ed32bc9a4c0016a278a0ea68b386393d303df09d5"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:29Z"
+    },
+    {
+      "id": "7585",
+      "title": "Lecce vs Inter",
+      "homeTeam": "Lecce",
+      "awayTeam": "Inter",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/7585.png",
+      "matchDate": "2026-12-18T06:45:00Z",
+      "sourceUrl": "https://soccerfull.net/lecce-vs-inter-7585.html",
+      "players": [
+        {
+          "id": "20167",
+          "type": "Full Match in ru",
+          "m3u8": "https://s13-s501690.s1q2105.com/hls/yQtT3rNXkAmO8yjH2rM3IFqvIEm5vP33/master.m3u8?token=1e0015cb0c74c4f5cd714e090246d38a-1798148967-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d11f1f4866f39d4bc8a94efc0602f1c0513f54b5eaaa0019f87fa8f099eed643"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:22Z"
+    },
+    {
+      "id": "7602",
+      "title": "Bayern München vs Werder Bremen",
+      "homeTeam": "Bayern München",
+      "awayTeam": "Werder Bremen",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/7602.png",
+      "matchDate": "2026-12-18T06:30:00Z",
+      "sourceUrl": "https://soccerfull.net/bayern-munchen-vs-werder-bremen-7602.html",
+      "players": [
+        {
+          "id": "20259",
+          "type": "Full Match in ru",
+          "m3u8": "https://m1-s1001604.97bf1.com/hls/AT8lGWUHnnJfyRt3updh9wsIaQo4sPUA/master.m3u8?token=497a08f3f58b2706c307a2cd25a97029-1798148640-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-867444d1f088f89240b06a63bb193469db243183f65d5618ea14478cb1fd1f8f"
+        }
+      ],
+      "foundAt": "2026-12-24T14:07:42Z"
+    },
+    {
+      "id": "7584",
+      "title": "Frosinone vs Lazio",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Lazio",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/7584.png",
+      "matchDate": "2026-12-18T04:30:00Z",
+      "sourceUrl": "https://soccerfull.net/frosinone-vs-lazio-7584.html",
+      "players": [
+        {
+          "id": "20171",
+          "type": "Full Match in ru",
+          "m3u8": "https://s13-s501690.s1q2105.com/hls/XSryx4eJ4Pj8ERYSsWqQ5VUUpa9BGLRS/master.m3u8?token=934be9cdcbf0a1788d8fbed52ac43966-1798148953-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-782aeed8863affef2274d1aa597f18ca61dcb62870c279b41ee0419f4a446bae"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:27Z"
+    },
+    {
+      "id": "6304",
+      "title": "Ajax vs Getafe",
+      "homeTeam": "Ajax",
+      "awayTeam": "Getafe",
+      "league": "Conference League",
+      "poster": "https://soccerfull.net/imgs/6304.png",
+      "matchDate": "2026-12-17T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/ajax-vs-getafe-6304.html",
+      "players": [
+        {
+          "id": "20163",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/yzk6gi8OoTXUkD4zN8jMcqFvpm87P5Yi/master.m3u8?token=e547bed0d31faa97d4c300437028c39e-1798148980-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-f24d67a004467ce75dbfba4e257738731bfc6739bb84bdde3f7faabcaa5081f2"
+        }
+      ],
+      "foundAt": "2026-12-24T14:08:56Z"
+    },
+    {
+      "id": "6272",
+      "title": "Espanyol vs Celta Vigo",
+      "homeTeam": "Espanyol",
+      "awayTeam": "Celta Vigo",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/6272.png",
+      "matchDate": "2026-12-14T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/espanyol-vs-celta-vigo-6272.html",
+      "players": [
+        {
+          "id": "20092",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/v3lucG8bClOGGQKQF61lA8glCdFlK6ME/master.m3u8?token=c1f4080b5ab546be6789ebe619fe15a8-1798149239-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-f2d969b32881c5ea528d3da92e2baf93e1d79df969932e3a03426ee6d634ac0e"
+        }
+      ],
+      "foundAt": "2026-12-24T14:14:57Z"
+    },
+    {
+      "id": "6271",
+      "title": "Hull City vs Tottenham Hotspur",
+      "homeTeam": "Hull City",
+      "awayTeam": "Tottenham Hotspur",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/6271.png",
+      "matchDate": "2026-12-14T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/hull-city-vs-tottenham-hotspur-6271.html",
+      "players": [
+        {
+          "id": "20078",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/UV7rPbFuXntrpNGDyzgCUOW8XAZyaNb7/master.m3u8?token=0db21a509759cd3a0f48e3e552744146-1798149293-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-cda1fa7d7a80b6469db56eb6bf5910050c013c5577e0729be33fb9ba4d4e1b09"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:34Z"
+    },
+    {
+      "id": "6274",
+      "title": "Juventus vs Monza",
+      "homeTeam": "Juventus",
+      "awayTeam": "Monza",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/6274.png",
+      "matchDate": "2026-12-14T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/juventus-vs-monza-6274.html",
+      "players": [
+        {
+          "id": "20089",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/wRX2wcvpxuKjU4yhNULdzREhs4nCXgxW/master.m3u8?token=42cb9deb1bd20792ce56c97ce3bde512-1798149252-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-ce0a8550996fa5c8568f370051c21ae424732b8e6359e03025e5e9cc84333cd3"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:32Z"
+    },
+    {
+      "id": "6273",
+      "title": "Atalanta vs Genoa",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Genoa",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/6273.png",
+      "matchDate": "2026-12-14T10:30:00Z",
+      "sourceUrl": "https://soccerfull.net/atalanta-vs-genoa-6273.html",
+      "players": [
+        {
+          "id": "20070",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/hpaMDOeo5UOOkp2f9RC46Vd62yXejQsk/master.m3u8?token=e483eb45bcb35a825845022c440f2700-1798149320-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-7f83184e17baa23572063fb09d88956204082af6756f41c01be3c8c5aa3fb016"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:38Z"
+    },
+    {
+      "id": "6260",
+      "title": "Real Madrid vs Osasuna",
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Osasuna",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/6260.png",
+      "matchDate": "2026-12-13T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/real-madrid-vs-osasuna-6260.html",
+      "players": [
+        {
+          "id": "20052",
+          "type": "Full Match in ru",
+          "m3u8": "https://s8-s251300.s1q2105.com/hls/KIxHE6WiDiRIX2E5Gz6LjtNL9havLTdD/master.m3u8?token=6b9491408fe87b2270014206738af83a-1798149361-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-fdddfe0daa82f8ebe4738c38b0c6d05d6d6c15a44e865892a169f74a04ca1118"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:02Z"
+    },
+    {
+      "id": "6264",
+      "title": "Napoli vs Milan",
+      "homeTeam": "Napoli",
+      "awayTeam": "Milan",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/6264.png",
+      "matchDate": "2026-12-13T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/napoli-vs-milan-6264.html",
+      "players": [
+        {
+          "id": "20054",
+          "type": "Full Match in ru",
+          "m3u8": "https://s8-s251300.s1q2105.com/hls/Rz4rPmIOpO82fTacWxOyRa08v93lYZYe/master.m3u8?token=f14ee81c0d7b4c6600c858ce576e486c-1798149348-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-b049acd29404fbea1b5d757a524ebad8b743e4837e2e658d07e82d704070ffbd"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:43Z"
+    },
+    {
+      "id": "6256",
+      "title": "Crystal Palace vs Manchester United",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Manchester United",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/6256.png",
+      "matchDate": "2026-12-13T12:00:00Z",
+      "sourceUrl": "https://soccerfull.net/crystal-palace-vs-manchester-united-6256.html",
+      "players": [
+        {
+          "id": "20041",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/RIpfZqyksmp6pl0q7wepnrgtf9qnTIAV/master.m3u8?token=04092302e63fde46222480bee600ee25-1798149389-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-59b5593039714fae9ef60a9b770028b09f136d4607bcaea506249973508c92d1"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:40Z"
+    },
+    {
+      "id": "6259",
+      "title": "Real Sociedad vs Getafe",
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "Getafe",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/6259.png",
+      "matchDate": "2026-12-13T10:30:00Z",
+      "sourceUrl": "https://soccerfull.net/real-sociedad-vs-getafe-6259.html",
+      "players": [
+        {
+          "id": "20045",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/D86qf60GxTvIkwn1IcJxIXNQdtlmRMDg/master.m3u8?token=174db402f69ec3dad7280c476a6086ac-1798149375-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-eeb4e447c4cca181c043fe55559d6704d8f9e1129a19bd4c87501ffebf085983"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:08Z"
+    },
+    {
+      "id": "6263",
+      "title": "Parma vs Fiorentina",
+      "homeTeam": "Parma",
+      "awayTeam": "Fiorentina",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/6263.png",
+      "matchDate": "2026-12-13T10:00:00Z",
+      "sourceUrl": "https://soccerfull.net/parma-vs-fiorentina-6263.html",
+      "players": [
+        {
+          "id": "20033",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/0LtuoDUlLrdjhbrlIOfDFWjtun77aGVp/master.m3u8?token=a5729a0c0018db879e6e9c48f4e40af8-1798149416-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-14c7e34ac13cd7763f42dca66dfebc8e3f79c7f6d7cbfca9c4b2e63a9050860b"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:48Z"
+    },
+    {
+      "id": "6266",
+      "title": "Hoffenheim vs Bayern München",
+      "homeTeam": "Hoffenheim",
+      "awayTeam": "Bayern München",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/6266.png",
+      "matchDate": "2026-12-13T09:30:00Z",
+      "sourceUrl": "https://soccerfull.net/hoffenheim-vs-bayern-munchen-6266.html",
+      "players": [
+        {
+          "id": "20037",
+          "type": "Full Match in ru",
+          "m3u8": "https://s8-s251300.s1q2105.com/hls/H2xRArvfISLdL98JzkGxwizPTZpSpE3c/master.m3u8?token=fbc875ed236f712e6eb29897af2f4f3e-1798149402-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-4f2513a377b0dfa1d9505d9bb326c57a7c00cbcfd65540edd3c2b367d5e5ce1d"
+        }
+      ],
+      "foundAt": "2026-12-24T14:07:47Z"
+    },
+    {
+      "id": "6255",
+      "title": "Coventry City vs Aston Villa",
+      "homeTeam": "Coventry City",
+      "awayTeam": "Aston Villa",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/6255.png",
+      "matchDate": "2026-12-13T09:30:00Z",
+      "sourceUrl": "https://soccerfull.net/coventry-city-vs-aston-villa-6255.html",
+      "players": [
+        {
+          "id": "20029",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/ru0sSBYoip5YFqyRw5Tz0tNxXuhLxSnT/master.m3u8?token=f112a2cd898b2f4faa7674e0132ad608-1798149429-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-2af5f0c4cb9e9ee42443a5c559949f1b1a978c9c8072146ed2d078ad5a0283c6"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:45Z"
+    },
+    {
+      "id": "6258",
+      "title": "Deportivo A Coruña vs Athletic Club",
+      "homeTeam": "Deportivo A Coruña",
+      "awayTeam": "Athletic Club",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/6258.png",
+      "matchDate": "2026-12-13T08:15:00Z",
+      "sourceUrl": "https://soccerfull.net/deportivo-a-coruna-vs-athletic-club-6258.html",
+      "players": [
+        {
+          "id": "20025",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/zXxf1OeAuv5SFl2emRSOOt356IMCd8tq/master.m3u8?token=a47e777b5df5bbef9bf32d02c432889a-1798149443-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-cc99a6a5a2de3a8d8a443e303f6e2c16072b9e89d5c71ddbb57465a32d9384a7"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:13Z"
+    },
+    {
+      "id": "6262",
+      "title": "Inter vs Torino",
+      "homeTeam": "Inter",
+      "awayTeam": "Torino",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/6262.png",
+      "matchDate": "2026-12-13T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/inter-vs-torino-6262.html",
+      "players": [
+        {
+          "id": "20023",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/MfM9Eh5aSSvqhkiCMfQRpledO1CADVIl/master.m3u8?token=b3f40da131954318a0038a83dbe965ee-1798149457-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d357e472dd6ebed966482d74cb53ce1179148b2ad248bbdd01294f4606103c36"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:53Z"
+    },
+    {
+      "id": "6254",
+      "title": "Sunderland vs Nottingham Forest",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Nottingham Forest",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/6254.png",
+      "matchDate": "2026-12-13T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/sunderland-vs-nottingham-forest-6254.html",
+      "players": [
+        {
+          "id": "20014",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/iUflt1iSK8yKXKDiy7aZ5rgVhdd31uKa/master.m3u8?token=59da1b2e8750b2e86bfde88219a6d81d-1798149484-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-ef64aa73fb641a65dfd699eeb147489ee1ecd05e53a8301cf84a5e3502d766fb"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:50Z"
+    },
+    {
+      "id": "6253",
+      "title": "Brighton & Hove Albion vs Everton",
+      "homeTeam": "Brighton & Hove Albion",
+      "awayTeam": "Everton",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/6253.png",
+      "matchDate": "2026-12-13T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/brighton-hove-albion-vs-everton-6253.html",
+      "players": [
+        {
+          "id": "20018",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/1QrYYUHeH50dy8CftXMKphAdYDVhoRG1/master.m3u8?token=dfa241599b46762e0c83c34017017365-1798149470-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-99791d036042c73928184a1b23fa40969260be269b377dc10304d409ef42f614"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:55Z"
+    },
+    {
+      "id": "6252",
+      "title": "Arsenal vs AFC Bournemouth",
+      "homeTeam": "Arsenal",
+      "awayTeam": "AFC Bournemouth",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/6252.png",
+      "matchDate": "2026-12-13T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/arsenal-vs-afc-bournemouth-6252.html",
+      "players": [
+        {
+          "id": "20010",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/sdhIWMg3o90xXkkRsqgnCPbEBAAuSu9m/master.m3u8?token=5a1a85c6e46ed1cfb29e0871b588c1d1-1798149498-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-cf744f5ccfc08b177aad642de3e8696c678e8ff30f7a978017056923fafef2e3"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:01Z"
+    },
+    {
+      "id": "6257",
+      "title": "Atlético Madrid vs Valencia",
+      "homeTeam": "Atlético Madrid",
+      "awayTeam": "Valencia",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/6257.png",
+      "matchDate": "2026-12-13T06:00:00Z",
+      "sourceUrl": "https://soccerfull.net/atletico-madrid-vs-valencia-6257.html",
+      "players": [
+        {
+          "id": "20007",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/sJo5NWjarZrNtdtrC1wp87aIF1i2M21B/master.m3u8?token=4e5c06c4b2701eeadf54e45025e39170-1798149511-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-bf431cd8576337aeca4a8539d929c85195518c70d1e92fb566d5bcee95d80f1a"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:18Z"
+    },
+    {
+      "id": "6261",
+      "title": "Lazio vs Roma",
+      "homeTeam": "Lazio",
+      "awayTeam": "Roma",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/6261.png",
+      "matchDate": "2026-12-13T04:30:00Z",
+      "sourceUrl": "https://soccerfull.net/lazio-vs-roma-6261.html",
+      "players": [
+        {
+          "id": "20002",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/akM8QOVjybBpjoIxHXQ1EZrQiHGq5bmO/master.m3u8?token=2d7927dd1021257b23fa3ade321910e4-1798149525-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-169378fc661fe4c3c8ec6fecae924e05a72342dd2098b14b91e7ede3395de9d8"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:59Z"
+    },
+    {
+      "id": "5991",
+      "title": "Real Betis vs Racing Santander",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Racing Santander",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/5991.png",
+      "matchDate": "2026-12-12T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/real-betis-vs-racing-santander-5991.html",
+      "players": [
+        {
+          "id": "19979",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/0fuIk8hZY9v7a6zyJy3dxn2rHyYyvvhb/master.m3u8?token=50d6063b56342e3cba64a1e6c8aaa9de-1798149565-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-98af81bba476599c8be738a07d4bb81ee9f04b875b28d3da5f5fbca1994f08cf"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:23Z"
+    },
+    {
+      "id": "5994",
+      "title": "Como vs Bologna",
+      "homeTeam": "Como",
+      "awayTeam": "Bologna",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/5994.png",
+      "matchDate": "2026-12-12T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/como-vs-bologna-5994.html",
+      "players": [
+        {
+          "id": "19982",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/xtvSNpe1Aq56FFrytPH0VAnEvnAxcByO/master.m3u8?token=f493a92c0514fb551ca52cc4b87c3c04-1798149552-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-2910253685838e8cab4f32c3bda8314618327bccb1f9adf4c14cc7726ce66aba"
+        }
+      ],
+      "foundAt": "2026-12-24T14:12:04Z"
+    },
+    {
+      "id": "5999",
+      "title": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+      "homeTeam": "Borussia Mönchengladbach",
+      "awayTeam": "Eintracht Frankfurt",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/5999.png",
+      "matchDate": "2026-12-12T10:30:00Z",
+      "sourceUrl": "https://soccerfull.net/borussia-monchengladbach-vs-eintracht-frankfurt-5999.html",
+      "players": [
+        {
+          "id": "19976",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/gsFTy0zjopO9eoSlUBMaXQICmI5Os41l/master.m3u8?token=e288551cfb9f087556d77bec6cc7eb70-1798149579-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-959f364b170e02f21c508b6dd258e0ab0d1ba7b8cea548353fc9459582c19187"
+        }
+      ],
+      "foundAt": "2026-12-24T14:07:53Z"
+    },
+    {
+      "id": "5990",
+      "title": "Málaga vs Barcelona",
+      "homeTeam": "Málaga",
+      "awayTeam": "Barcelona",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/5990.png",
+      "matchDate": "2026-12-12T10:30:00Z",
+      "sourceUrl": "https://soccerfull.net/malaga-vs-barcelona-5990.html",
+      "players": [
+        {
+          "id": "19970",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/yg0kYNYPLc9QZD4eBKAbwZPtsbbTFRN1/master.m3u8?token=dc9bc6165c82ac138b512617712c0cd9-1798149606-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-f9c5d727ec12891690c3a028094aba66e14735661e72015319d281656b5d0d96"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:28Z"
+    },
+    {
+      "id": "5987",
+      "title": "Manchester City vs Chelsea",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Chelsea",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/5987.png",
+      "matchDate": "2026-12-12T10:30:00Z",
+      "sourceUrl": "https://soccerfull.net/manchester-city-vs-chelsea-5987.html",
+      "players": [
+        {
+          "id": "19973",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/7tpBiRv62yyIAVfsIE1EGTwpWMqfmYY4/master.m3u8?token=b7d379c703b7f38164a818fadb18b681-1798149593-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-46f21bed99e392d58996af08483b90f4f84b4d3bb175d804f2b34e3aa646cef6"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:06Z"
+    },
+    {
+      "id": "5993",
+      "title": "Lecce vs Sassuolo",
+      "homeTeam": "Lecce",
+      "awayTeam": "Sassuolo",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/5993.png",
+      "matchDate": "2026-12-12T10:00:00Z",
+      "sourceUrl": "https://soccerfull.net/lecce-vs-sassuolo-5993.html",
+      "players": [
+        {
+          "id": "19967",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/WBsfnKm5Jry5TVobB9dCFnbnqEochOTl/master.m3u8?token=612e15d1754d76af3e3a54888341a577-1798149620-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-29bad771407579293f7023548d5c436d3c5df1f9b82bffac18c98aa6f6319c5c"
+        }
+      ],
+      "foundAt": "2026-12-24T14:12:09Z"
+    },
+    {
+      "id": "6000",
+      "title": "Paris Saint-Germain vs Paris FC",
+      "homeTeam": "Paris Saint-Germain",
+      "awayTeam": "Paris FC",
+      "league": "Ligue 1",
+      "poster": "https://soccerfull.net/imgs/6000.png",
+      "matchDate": "2026-12-12T09:15:00Z",
+      "sourceUrl": "https://soccerfull.net/paris-saint-germain-vs-paris-fc-6000.html",
+      "players": [
+        {
+          "id": "19964",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/bwNiRWdKyb21Zn1ORXFcV3ztueJDfPnZ/master.m3u8?token=cb4ce92d2e1ec4600e12bb81b0ea1b1d-1798149634-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-c8ee3157eea5538dbf2908fd980a67c26e35279d0d6724b3960af1fa0c43b904"
+        }
+      ],
+      "foundAt": "2026-12-24T14:13:03Z"
+    },
+    {
+      "id": "5989",
+      "title": "Villarreal vs Rayo Vallecano",
+      "homeTeam": "Villarreal",
+      "awayTeam": "Rayo Vallecano",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/5989.png",
+      "matchDate": "2026-12-12T08:15:00Z",
+      "sourceUrl": "https://soccerfull.net/villarreal-vs-rayo-vallecano-5989.html",
+      "players": [
+        {
+          "id": "19950",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/oKsARrxnFRpMbd9R9iPXN1ygWAnsSIxJ/master.m3u8?token=c002a752521ccd5f7003cbbc5ee5a74f-1798149702-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-466d45e8bc30cc1c20776c967f71bef5dfc0368ed27bc937ac97dc8852d0b193"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:34Z"
+    },
+    {
+      "id": "5986",
+      "title": "Liverpool vs Leeds United",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Leeds United",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/5986.png",
+      "matchDate": "2026-12-12T08:00:00Z",
+      "sourceUrl": "https://soccerfull.net/liverpool-vs-leeds-united-5986.html",
+      "players": [
+        {
+          "id": "19932",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/8irg3bFtywHu3PjjwMTn9UFHGK1hds5q/master.m3u8?token=7956f391c538a6802998c032359773a8-1798149783-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-e1f21497223be6fb962a6223835dc744cd4e9f9fcb806fa16360dea9a0e51b13"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:11Z"
+    },
+    {
+      "id": "5985",
+      "title": "Ipswich Town vs Newcastle United",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Newcastle United",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/5985.png",
+      "matchDate": "2026-12-12T08:00:00Z",
+      "sourceUrl": "https://soccerfull.net/ipswich-town-vs-newcastle-united-5985.html",
+      "players": [
+        {
+          "id": "19938",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/lAZM0a7YY2FO0ytKuvUkoPUca2S914Yc/master.m3u8?token=227f4a7c986c011631384229156d0985-1798149756-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-35f6f1f5717f98fa9f131beab5664d8ff2dc42a09e3066c5ff52449769779784"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:16Z"
+    },
+    {
+      "id": "5984",
+      "title": "Fulham vs Brentford",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brentford",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/5984.png",
+      "matchDate": "2026-12-12T08:00:00Z",
+      "sourceUrl": "https://soccerfull.net/fulham-vs-brentford-5984.html",
+      "players": [
+        {
+          "id": "19935",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/0fdKKfvE8CkAxKzqEKD9TKOMnjbkjai7/master.m3u8?token=b86ac10d200b3f774b7d7727f6b47f1d-1798149770-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-3b7283b4cbb85e1f30f1f39a4b1011bee3a648db6bdab512570fea04c96140fc"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:22Z"
+    },
+    {
+      "id": "5996",
+      "title": "Borussia Dortmund vs Augsburg",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Augsburg",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/5996.png",
+      "matchDate": "2026-12-12T07:30:00Z",
+      "sourceUrl": "https://soccerfull.net/borussia-dortmund-vs-augsburg-5996.html",
+      "players": [
+        {
+          "id": "19941",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/m6CmeSXAN17iuVTZJfLVxph7L4JZfa6V/master.m3u8?token=37377c3e26deb6da6f6e0b3cfc4ab057-1798149742-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-bca9031de2dd2ff2fd490b79aa4b1ef99155e1fab0fd01df486101b43ee94cbe"
+        }
+      ],
+      "foundAt": "2026-12-24T14:08:02Z"
+    },
+    {
+      "id": "5995",
+      "title": "1. FC Köln vs RB Leipzig",
+      "homeTeam": "1. FC Köln",
+      "awayTeam": "RB Leipzig",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/5995.png",
+      "matchDate": "2026-12-12T07:30:00Z",
+      "sourceUrl": "https://soccerfull.net/1-fc-koln-vs-rb-leipzig-5995.html",
+      "players": [
+        {
+          "id": "19944",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/7hn0A4BsQdsu7UQYogV2VlofrVPId6jC/master.m3u8?token=2d667ce15b626623929b622688513080-1798149729-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-7e15fb34a90acdbdbb5c37e361ac8fb3a13839a645890a5ce6f1b15fc2ad63cf"
+        }
+      ],
+      "foundAt": "2026-12-24T14:08:07Z"
+    },
+    {
+      "id": "5992",
+      "title": "Cagliari vs Venezia",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Venezia",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/5992.png",
+      "matchDate": "2026-12-12T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/cagliari-vs-venezia-5992.html",
+      "players": [
+        {
+          "id": "19918",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/QyBGYUro5OhDwTJodiAhUCGWUpXtAEmN/master.m3u8?token=b38e7ad9bd46af0b12b03c956f6553e4-1798149838-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-cd17011d2eabfdfc2fb441ed8897d5b0cb241bc3a2bbf13c6fd790c5e3886df7"
+        }
+      ],
+      "foundAt": "2026-12-24T14:12:14Z"
+    },
+    {
+      "id": "5980",
+      "title": "Elche vs Sevilla",
+      "homeTeam": "Elche",
+      "awayTeam": "Sevilla",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/5980.png",
+      "matchDate": "2026-12-11T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/elche-vs-sevilla-5980.html",
+      "players": [
+        {
+          "id": "19913",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/QRgKHzUUMDaPv9qlnXnq1qptfhdZl1Eh/master.m3u8?token=81ad8c8bb05d76837d2f350e7260f329-1798149865-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-7362efbf9d9837ed3cf33552ffccf8489afb238ed115c1b6eea22aee7d6e11fb"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:41Z"
+    },
+    {
+      "id": "5981",
+      "title": "Udinese vs Frosinone",
+      "homeTeam": "Udinese",
+      "awayTeam": "Frosinone",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/5981.png",
+      "matchDate": "2026-12-11T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/udinese-vs-frosinone-5981.html",
+      "players": [
+        {
+          "id": "19912",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/IU28XloLLS8McGZbaVnjgTbv55bt4iBb/master.m3u8?token=ce0f258c5c2c8d357a0dec5dbc785a61-1798149879-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-53491e1df3651dee5674bfb1c5254102cffd50f33cdb4ac60ef9de9466234335"
+        }
+      ],
+      "foundAt": "2026-12-24T14:12:19Z"
+    },
+    {
+      "id": "5983",
+      "title": "Auxerre vs Toulouse",
+      "homeTeam": "Auxerre",
+      "awayTeam": "Toulouse",
+      "league": "Ligue 1",
+      "poster": "https://soccerfull.net/imgs/5983.png",
+      "matchDate": "2026-12-11T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/auxerre-vs-toulouse-5983.html",
+      "players": [
+        {
+          "id": "19926",
+          "type": "Full Match in ru",
+          "m3u8": "https://m1-s1001604.97bf1.com/hls/7bjuhKmMnNoZKyD1U8CnQN5BowQOGlTh/master.m3u8?token=b4aef1f3d4d2b7384e714276cac90365-1798149797-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-786dad79c5d86b6a17f32bfa1d32711594f0f522c22f8d98d0dcae42581c4786"
+        }
+      ],
+      "foundAt": "2026-12-24T14:13:12Z"
+    },
+    {
+      "id": "5982",
+      "title": "Hamburger SV vs Schalke 04",
+      "homeTeam": "Hamburger SV",
+      "awayTeam": "Schalke 04",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/5982.png",
+      "matchDate": "2026-12-11T12:30:00Z",
+      "sourceUrl": "https://soccerfull.net/hamburger-sv-vs-schalke-04-5982.html",
+      "players": [
+        {
+          "id": "19911",
+          "type": "Full Match in ru",
+          "m3u8": "https://m1-s1001604.97bf1.com/hls/dcLg9OEQPidnJLkk35uZUuQeFxuRVg0D/master.m3u8?token=9e3c4771831862e85106f3e8e2dd4ef2-1798149892-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-69cfe6badc95b1bb31ad4f4ccf54797209bc135a5bf867bc364cc4bc79582f4d"
+        }
+      ],
+      "foundAt": "2026-12-24T14:08:12Z"
+    },
+    {
+      "id": "5955",
+      "title": "Bayer Leverkusen vs Beşiktaş",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "Beşiktaş",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5955.png",
+      "matchDate": "2026-12-10T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/bayer-leverkusen-vs-besiktas-5955.html",
+      "players": [
+        {
+          "id": "19893",
+          "type": "Full Match in ru",
+          "m3u8": "https://s9-s1001604.97bf1.com/hls/vInczwj2XvlL9LlZZVBcKBYofMg1v61N/master.m3u8?token=66111d65a64765f648edc176d2d3282e-1798149947-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-1b7898eba2d5e0e888cd0142578df7f3efc675e831f04509afa8aafb07dd75b4"
+        }
+      ],
+      "foundAt": "2026-12-24T14:09:45Z"
+    },
+    {
+      "id": "5960",
+      "title": "Real Sociedad vs Torreense",
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "Torreense",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5960.png",
+      "matchDate": "2026-12-10T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/real-sociedad-vs-torreense-5960.html",
+      "players": [
+        {
+          "id": "19903",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/TI4UiJ6PBSaHzb2wwisCDNwWxnHIMzeO/master.m3u8?token=110dc4393160a3a8505e07caa258a7e3-1798149919-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-5974f4946d4ad7a6270a6d8bc203d482bba841121e22d651b6b448c7f459ec27"
+        }
+      ],
+      "foundAt": "2026-12-24T14:09:50Z"
+    },
+    {
+      "id": "5956",
+      "title": "Benfica vs OFI Crete",
+      "homeTeam": "Benfica",
+      "awayTeam": "OFI Crete",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5956.png",
+      "matchDate": "2026-12-10T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/benfica-vs-ofi-crete-5956.html",
+      "players": [
+        {
+          "id": "19900",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/4Ulv7Ce4HiXd27udlB9irnIzorCzEXGL/master.m3u8?token=2a71fc03167059105f87f96146e63295-1798149933-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-cc50b971dafe86ee81b5ef26fc437673d198e52491e447d836058bccde2098b8"
+        }
+      ],
+      "foundAt": "2026-12-24T14:09:59Z"
+    },
+    {
+      "id": "5953",
+      "title": "Milan vs Sunderland",
+      "homeTeam": "Milan",
+      "awayTeam": "Sunderland",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5953.png",
+      "matchDate": "2026-12-10T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/milan-vs-sunderland-5953.html",
+      "players": [
+        {
+          "id": "19890",
+          "type": "Full Match in ru",
+          "m3u8": "https://s9-s1001604.97bf1.com/hls/Azd1lHsGKCORg6byYTYrQTMAqy19nFuT/master.m3u8?token=fd21321d7094fde59a9e8e56d5b08c23-1798149960-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-e36aa9b2eda8f220c56e91417c2c5a94f05315be046f4ff89f3ace0b0b3d5d6e"
+        }
+      ],
+      "foundAt": "2026-12-24T14:10:05Z"
+    },
+    {
+      "id": "5949",
+      "title": "Marseille vs Celta Vigo",
+      "homeTeam": "Marseille",
+      "awayTeam": "Celta Vigo",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5949.png",
+      "matchDate": "2026-12-10T10:45:00Z",
+      "sourceUrl": "https://soccerfull.net/marseille-vs-celta-vigo-5949.html",
+      "players": [
+        {
+          "id": "19906",
+          "type": "Full Match in ru",
+          "m3u8": "https://s15-s1001604.s1q2105.com/hls/LWBHRlkkNyC3XhR7t01mjhiORpJyfiWI/master.m3u8?token=19c177e1130e563e7126b1f62931cf6e-1798149906-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-0bd0ba819a52e8e3f454ed6ed8d8fb4cfe032a41660de77beb397df05cfb3646"
+        }
+      ],
+      "foundAt": "2026-12-24T14:10:23Z"
+    },
+    {
+      "id": "5510",
+      "title": "VfB Stuttgart vs Lille",
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "Lille",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5510.png",
+      "matchDate": "2026-12-09T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/vfb-stuttgart-vs-lille-5510.html",
+      "players": [
+        {
+          "id": "19855",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/x84SnuUpRmu6Fwa2Yric2EMEyEjXE5At/master.m3u8?token=86a92e57c5c7163a71de4f7d023c7e9b-1798150083-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-fee20c8bc575e350ab416e3c961dcbe33c6c35d8de86080ce992fbc614cf448c"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:44Z"
+    },
+    {
+      "id": "5509",
+      "title": "PSV Eindhoven vs Atlético Madrid",
+      "homeTeam": "PSV Eindhoven",
+      "awayTeam": "Atlético Madrid",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5509.png",
+      "matchDate": "2026-12-09T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/psv-eindhoven-vs-atletico-madrid-5509.html",
+      "players": [
+        {
+          "id": "19858",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/eNSR3rHPPTCxHcIUQwOzudZ4IWqqLZlt/master.m3u8?token=51e10e42a49355b635381315c371db25-1798150041-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-2c6c68f8564079b3ccb190b0d974d714f2550aaa57c57e181c7de57e2d626555"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:49Z"
+    },
+    {
+      "id": "5508",
+      "title": "Liverpool vs FC Porto",
+      "homeTeam": "Liverpool",
+      "awayTeam": "FC Porto",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5508.png",
+      "matchDate": "2026-12-09T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/liverpool-vs-fc-porto-5508.html",
+      "players": [
+        {
+          "id": "19859",
+          "type": "Full Match in ru",
+          "m3u8": "https://s1-s501740.97bf1.com/hls/AXpQhrXQTBW8T8SenOKibhJgXypt4kPT/master.m3u8?token=cc079d742aa53b8677887456a288159a-1798150028-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-da4f7a17f856eec3798b088cdbde6f0fd1a1e27507a81273b74f5b42cba7f068"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:55Z"
+    },
+    {
+      "id": "5507",
+      "title": "Lens vs Bodø/Glimt",
+      "homeTeam": "Lens",
+      "awayTeam": "Bodø/Glimt",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5507.png",
+      "matchDate": "2026-12-09T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/lens-vs-bodo-glimt-5507.html",
+      "players": [
+        {
+          "id": "19870",
+          "type": "Full Match in ru",
+          "m3u8": "https://s1-s501740.97bf1.com/hls/kOGzUp6GRdD3Ke4XqIEiYx78Yx6PaBwh/master.m3u8?token=60d7ff4539080116e33027dcb6b77461-1798150000-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-f9e1451096e638cffedfd7d0ff645a7a0edb19f90ade63f20a991b0e4420f124"
+        }
+      ],
+      "foundAt": "2026-12-24T14:18:10Z"
+    },
+    {
+      "id": "5506",
+      "title": "LASK vs Fenerbahçe",
+      "homeTeam": "LASK",
+      "awayTeam": "Fenerbahçe",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5506.png",
+      "matchDate": "2026-12-09T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/lask-vs-fenerbahce-5506.html",
+      "players": [
+        {
+          "id": "19862",
+          "type": "Full Match in ru",
+          "m3u8": "https://s1-s501740.97bf1.com/hls/9R7zS0NLHVLJ8qoQqW7aJao6DnFg18mN/master.m3u8?token=6577c161d2d21aeeb5344f43a784ff73-1798150014-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-395c9524caa7722da39cd5aeedce8661824f97e34395252f2a7039d054bda0a0"
+        }
+      ],
+      "foundAt": "2026-12-24T14:18:16Z"
+    },
+    {
+      "id": "5505",
+      "title": "Borussia Dortmund vs Inter",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Inter",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5505.png",
+      "matchDate": "2026-12-09T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/borussia-dortmund-vs-inter-5505.html",
+      "players": [
+        {
+          "id": "19857",
+          "type": "Full Match in ru",
+          "m3u8": "https://s14-s1001604.97bf1.com/hls/Qoy8Yb5FuAryYhvfuK8WBsRnlc9fxrn6/master.m3u8?token=b973971eeaf886c4d909ac9a1c35da12-1798150055-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-4ef2551ce92cb5ea82ee87b7877763ef9ff7a98832ff922276a79d280d21b1f3"
+        }
+      ],
+      "foundAt": "2026-12-24T14:18:21Z"
+    },
+    {
+      "id": "5504",
+      "title": "Arsenal vs Real Madrid",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Real Madrid",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5504.png",
+      "matchDate": "2026-12-09T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/arsenal-vs-real-madrid-5504.html",
+      "players": [
+        {
+          "id": "19856",
+          "type": "Full Match in ru",
+          "m3u8": "https://s14-s1001604.97bf1.com/hls/YwJ6C6hkiCIZVbJiYo1KKeVDgASDklk8/master.m3u8?token=91b87dd87ec30dbee4b96592f5fa197d-1798150068-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-598088c2c10aa2259fccd6e364d2babee77af846282010c1e12a6a80ae1e340f"
+        }
+      ],
+      "foundAt": "2026-12-24T14:18:26Z"
+    },
+    {
+      "id": "5503",
+      "title": "Slovan Bratislava vs Shakhtar Donetsk",
+      "homeTeam": "Slovan Bratislava",
+      "awayTeam": "Shakhtar Donetsk",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5503.png",
+      "matchDate": "2026-12-09T10:45:00Z",
+      "sourceUrl": "https://soccerfull.net/slovan-bratislava-vs-shakhtar-donetsk-5503.html",
+      "players": [
+        {
+          "id": "19879",
+          "type": "Full Match in ru",
+          "m3u8": "https://m1-s1001604.97bf1.com/hls/r6uZ3SZt2DraMoP0T6GbuAu6mQjalWtg/master.m3u8?token=64034ff0aa0c5299db75bc9affdc3157-1798149974-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-ca4179264142716e050a55bfcfcadb3e1159dddb9be19384cee9402271505efe"
+        }
+      ],
+      "foundAt": "2026-12-24T14:18:42Z"
+    },
+    {
+      "id": "5502",
+      "title": "Real Betis vs Como",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Como",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5502.png",
+      "matchDate": "2026-12-09T10:45:00Z",
+      "sourceUrl": "https://soccerfull.net/real-betis-vs-como-5502.html",
+      "players": [
+        {
+          "id": "19838",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/Xn06N7aQvuIJKoeVQ4OWbFm4b6Un0b9w/master.m3u8?token=4c1b85ed6b46c7d1f52b2a52f5a01c14-1798150097-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-42d503cace3d13dc679bca9ff8e0dcad235eea6db61391b7798895e1f5cf89ad"
+        }
+      ],
+      "foundAt": "2026-12-24T14:18:47Z"
+    },
+    {
+      "id": "5501",
+      "title": "Napoli vs Club Brugge",
+      "homeTeam": "Napoli",
+      "awayTeam": "Club Brugge",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5501.png",
+      "matchDate": "2026-12-08T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/napoli-vs-club-brugge-5501.html",
+      "players": [
+        {
+          "id": "19793",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/ITfh319e531fGNbmmxgbU9ZVojl6WriM/master.m3u8?token=d12b08636abf34e559b02b0740d6f506-1798150232-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-5bff321a7a774d3a15c3de3315e1bba843afbfe0be111a2e1c75beb18f8bf7f7"
+        }
+      ],
+      "foundAt": "2026-12-24T14:18:52Z"
+    },
+    {
+      "id": "5500",
+      "title": "Roma vs Sporting CP",
+      "homeTeam": "Roma",
+      "awayTeam": "Sporting CP",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5500.png",
+      "matchDate": "2026-12-08T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/roma-vs-sporting-cp-5500.html",
+      "players": [
+        {
+          "id": "19809",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/5Be3QyxYMj1bPWo4vFYIwHAG6MrAJCkb/master.m3u8?token=1d7756685a4aa7bf52a09e90e6419e8c-1798150178-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-3bc850b465e98069182aab73320c9bcd7d28af8b5f6b9a5f94c6980b978ba02c"
+        }
+      ],
+      "foundAt": "2026-12-24T14:18:57Z"
+    },
+    {
+      "id": "5499",
+      "title": "Manchester United vs RB Leipzig",
+      "homeTeam": "Manchester United",
+      "awayTeam": "RB Leipzig",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5499.png",
+      "matchDate": "2026-12-08T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/manchester-united-vs-rb-leipzig-5499.html",
+      "players": [
+        {
+          "id": "19754",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/kiQdwmpeAgr2JxHRdMu1io2XrKgHDjPm/master.m3u8?token=79fb87a90e4864186f3bdce6223c5f9f-1798150355-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-db9c614f3315eacb42c16c763c1506270157d92fd30b6b01933b8574ed345b6f"
+        }
+      ],
+      "foundAt": "2026-12-24T14:19:03Z"
+    },
+    {
+      "id": "5498",
+      "title": "Bayern München vs Slavia Prague",
+      "homeTeam": "Bayern München",
+      "awayTeam": "Slavia Prague",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5498.png",
+      "matchDate": "2026-12-08T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/bayern-munchen-vs-slavia-prague-5498.html",
+      "players": [
+        {
+          "id": "19817",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-s1001604.97bf1.com/hls/AY23yP6d1wu778xBdZ7AI2fCavSiAvoZ/master.m3u8?token=b6f218dea74996d65192381b588ceb4a-1798150151-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-06ed9baabe0f2a80b6016db8bc32472fb4f0bfdb690a486005a2dfc4b44db1eb"
+        }
+      ],
+      "foundAt": "2026-12-24T14:19:08Z"
+    },
+    {
+      "id": "5497",
+      "title": "Barcelona vs Manchester City",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Manchester City",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5497.png",
+      "matchDate": "2026-12-08T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/barcelona-vs-manchester-city-5497.html",
+      "players": [
+        {
+          "id": "19758",
+          "type": "Full Match in ru",
+          "m3u8": "https://s7-s501690.s1q2105.com/hls/QrO5gxYZLR1L7Iu0FpWwjgg70GpyPadR/master.m3u8?token=cdee34ec7ff39381500f93e655c0ae09-1798150328-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-59b9adac527fccee1ac14fe8edecdb569dd089d664ce05c3cbd448436ae09a29"
+        }
+      ],
+      "foundAt": "2026-12-24T14:19:13Z"
+    },
+    {
+      "id": "5496",
+      "title": "Aston Villa vs Paris Saint-Germain",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Paris Saint-Germain",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5496.png",
+      "matchDate": "2026-12-08T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/aston-villa-vs-paris-saint-germain-5496.html",
+      "players": [
+        {
+          "id": "19757",
+          "type": "Full Match in ru",
+          "m3u8": "https://s14-s1001604.97bf1.com/hls/XU4ytZ38kr91s6jbctxHhLOVgWWLGj9T/master.m3u8?token=ca639f5ec2d47ed6855a739dc8cab0e1-1798150341-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-c214f4138377573f9a58f9a2ea78a36cbcf00806134652e90addfe6dcf305b30"
+        }
+      ],
+      "foundAt": "2026-12-24T14:19:18Z"
+    },
+    {
+      "id": "5495",
+      "title": "AEK Athens vs Galatasaray",
+      "homeTeam": "AEK Athens",
+      "awayTeam": "Galatasaray",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5495.png",
+      "matchDate": "2026-12-08T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/aek-athens-vs-galatasaray-5495.html",
+      "players": [
+        {
+          "id": "19801",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/EGBvOgRaNtBUtfuZQkCpyACTTqxbwCKz/master.m3u8?token=ab92d397efcc7c0389a95f92651977bd-1798150205-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d0062ccb8d93b222e899552b6b524d2c12c3bee20164ad693b603e4b335b5199"
+        }
+      ],
+      "foundAt": "2026-12-24T14:19:34Z"
+    },
+    {
+      "id": "5493",
+      "title": "Viking vs Feyenoord",
+      "homeTeam": "Viking",
+      "awayTeam": "Feyenoord",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5493.png",
+      "matchDate": "2026-12-08T10:45:00Z",
+      "sourceUrl": "https://soccerfull.net/viking-vs-feyenoord-5493.html",
+      "players": [
+        {
+          "id": "19786",
+          "type": "Full Match in ru",
+          "m3u8": "https://s14-s1001604.97bf1.com/hls/NtB9pb3EjeBr3McCchOl3yTtMZHbHVO0/master.m3u8?token=c96623c6b1acbdc3218b6afa30316a96-1798150260-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-588f2a768380eb26e7a4c07d97e127386cbe9c42faf95a092cf7f5bdb80b20a1"
+        }
+      ],
+      "foundAt": "2026-12-24T14:19:51Z"
+    },
+    {
+      "id": "5454",
+      "title": "Sevilla vs Málaga",
+      "homeTeam": "Sevilla",
+      "awayTeam": "Málaga",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/5454.png",
+      "matchDate": "2026-12-07T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/sevilla-vs-malaga-5454.html",
+      "players": [
+        {
+          "id": "19745",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/4dUSmQpmxrdUzQUg4MEoQ3ldr5FmZrDC/master.m3u8?token=414d4df99c5f6d7a59b7f48d56e062e4-1798150369-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-cb18677be82020e0e01f2fffc50085e6c1b89841dd5ea6097023e88982d1f8c3"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:46Z"
+    },
+    {
+      "id": "5456",
+      "title": "Fiorentina vs Cagliari",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Cagliari",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/5456.png",
+      "matchDate": "2026-12-07T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/fiorentina-vs-cagliari-5456.html",
+      "players": [
+        {
+          "id": "19825",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/dYMvcGzyRBcjxYRr14d2qCcaWwv0HMo1/master.m3u8?token=896352e2d7ecd6b01e7135732b771ecc-1798150124-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-45a45a32b3965e7bc5360564ef4bef9ade73e1930f325505a959acbd6e910564"
+        }
+      ],
+      "foundAt": "2026-12-24T14:12:35Z"
+    },
+    {
+      "id": "5455",
+      "title": "Venezia vs Sassuolo",
+      "homeTeam": "Venezia",
+      "awayTeam": "Sassuolo",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/5455.png",
+      "matchDate": "2026-12-07T10:30:00Z",
+      "sourceUrl": "https://soccerfull.net/venezia-vs-sassuolo-5455.html",
+      "players": [
+        {
+          "id": "19737",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/D9YDfjYqMxWEKfMIZgafWgD3MiOFlIhc/master.m3u8?token=55110504bbc503686f8b1deba3b05459-1798147672-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-3c2030afc471ad04b9ed293100bb8ee038ccb0174bb0bb2cbcb22b05eee4fc09"
+        }
+      ],
+      "foundAt": "2026-12-24T14:12:40Z"
+    },
+    {
+      "id": "5443",
+      "title": "Atlético Madrid vs Real Betis",
+      "homeTeam": "Atlético Madrid",
+      "awayTeam": "Real Betis",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/5443.png",
+      "matchDate": "2026-12-06T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/atletico-madrid-vs-real-betis-5443.html",
+      "players": [
+        {
+          "id": "19706",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/qQmBPDOYumTOOetUBqQPHaAxpfxjmdSZ/master.m3u8?token=039bdc6e22bfdc7b2adce44838288c56-1798150478-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-1fdc5eb5b3a1d13ad02b8ee0614c47858f3664022d81264e079f7bbb9f579a14"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:51Z"
+    },
+    {
+      "id": "5447",
+      "title": "Milan vs Parma",
+      "homeTeam": "Milan",
+      "awayTeam": "Parma",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/5447.png",
+      "matchDate": "2026-12-06T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/milan-vs-parma-5447.html",
+      "players": [
+        {
+          "id": "19701",
+          "type": "Full Match in ru",
+          "m3u8": "https://s14-s1001604.97bf1.com/hls/pSPbV6QfxNSOhe3HvH3u9ricIuHFPej8/master.m3u8?token=8b5b02a58f9db7cbc75f2c0413de7132-1798147781-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-ff86ed6a395dd378f91c201e8d13ecb4ce3136b4d0de8f2fe7abfd09a4d3b91d"
+        }
+      ],
+      "foundAt": "2026-12-24T14:12:46Z"
+    },
+    {
+      "id": "5452",
+      "title": "Marseille vs Nice",
+      "homeTeam": "Marseille",
+      "awayTeam": "Nice",
+      "league": "Ligue 1",
+      "poster": "https://soccerfull.net/imgs/5452.png",
+      "matchDate": "2026-12-06T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/marseille-vs-nice-5452.html",
+      "players": [
+        {
+          "id": "19721",
+          "type": "Full Match in ru",
+          "m3u8": "https://s9-s1001604.97bf1.com/hls/7Bp3wBsGXr3dJbQ3UXT4QfQbYqCB5IGN/master.m3u8?token=163ad575e86c71bb23aacbb91c7f05b3-1798147699-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-5d60b1d7d83a29bcd623f9568d6a6de7ef380344c4b90ba30035ee94cec5b779"
+        }
+      ],
+      "foundAt": "2026-12-24T14:13:28Z"
+    },
+    {
+      "id": "5442",
+      "title": "Getafe vs Valencia",
+      "homeTeam": "Getafe",
+      "awayTeam": "Valencia",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/5442.png",
+      "matchDate": "2026-12-06T10:30:00Z",
+      "sourceUrl": "https://soccerfull.net/getafe-vs-valencia-5442.html",
+      "players": [
+        {
+          "id": "19689",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/DTWzZVc38XURspGWkJxkZyKzXpjnv3vX/master.m3u8?token=3dea8a527b9f9b0e95ac6419258b5240-1798150532-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-8c7a2daee5149ff8937ff3ddb7ce60b47e567ef28722130d25e14c2d801d3b4f"
+        }
+      ],
+      "foundAt": "2026-12-24T14:15:56Z"
+    },
+    {
+      "id": "5446",
+      "title": "Juventus vs Udinese",
+      "homeTeam": "Juventus",
+      "awayTeam": "Udinese",
+      "league": "Serie A",
+      "poster": "https://soccerfull.net/imgs/5446.png",
+      "matchDate": "2026-12-06T10:00:00Z",
+      "sourceUrl": "https://soccerfull.net/juventus-vs-udinese-5446.html",
+      "players": [
+        {
+          "id": "19685",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/74PmxgsJMvBt9n9yBocXHJ6G35oqYoRl/master.m3u8?token=d41b0688f3624aaa0fcabfaf4d12d048-1798147822-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-e6c52b441dca9776a8df377aef382f951d04493122c2c7c7f898adffe934618b"
+        }
+      ],
+      "foundAt": "2026-12-24T14:12:51Z"
+    },
+    {
+      "id": "5449",
+      "title": "Elversberg vs VfB Stuttgart",
+      "homeTeam": "Elversberg",
+      "awayTeam": "VfB Stuttgart",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/5449.png",
+      "matchDate": "2026-12-06T09:30:00Z",
+      "sourceUrl": "https://soccerfull.net/elversberg-vs-vfb-stuttgart-5449.html",
+      "players": [
+        {
+          "id": "19682",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/gTF0UNTZOfkosEx4G8OZQz2mmcji059h/master.m3u8?token=b2f3fd7cbeb2cbf49f5833b233e16114-1798147835-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-b58535cea778acb82e3db183fff46760e752e3f03ab218c935dfd87a96c02f0b"
+        }
+      ],
+      "foundAt": "2026-12-24T14:08:17Z"
+    },
+    {
+      "id": "5435",
+      "title": "Tottenham Hotspur vs Arsenal",
+      "homeTeam": "Tottenham Hotspur",
+      "awayTeam": "Arsenal",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/5435.png",
+      "matchDate": "2026-12-06T09:30:00Z",
+      "sourceUrl": "https://soccerfull.net/tottenham-hotspur-vs-arsenal-5435.html",
+      "players": [
+        {
+          "id": "19677",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/7Q8pdbiQeBspTts6EME1x5gD4oiN7sDh/master.m3u8?token=c413ad80420be64db023f4274c432a43-1798150627-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-a44b7224720ee284820c2fe03de46f8e893fb0185c61e5137d0b5bb83b6b8012"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:27Z"
+    },
+    {
+      "id": "5441",
+      "title": "Athletic Club vs Real Madrid",
+      "homeTeam": "Athletic Club",
+      "awayTeam": "Real Madrid",
+      "league": "LaLiga",
+      "poster": "https://soccerfull.net/imgs/5441.png",
+      "matchDate": "2026-12-06T08:15:00Z",
+      "sourceUrl": "https://soccerfull.net/athletic-club-vs-real-madrid-5441.html",
+      "players": [
+        {
+          "id": "19676",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/kXzxHvOCAZVqSZDj0qPAUSXLdN9Vd2l0/master.m3u8?token=e0601e2043d5d2bd49ad713ccb321266-1798147917-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-048fa2f403441f681718b33d526be49bfdc908280c3886b556983f098915a028"
+        }
+      ],
+      "foundAt": "2026-12-24T14:16:02Z"
+    },
+    {
+      "id": "5448",
+      "title": "Schalke 04 vs Borussia Dortmund",
+      "homeTeam": "Schalke 04",
+      "awayTeam": "Borussia Dortmund",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/5448.png",
+      "matchDate": "2026-12-06T07:30:00Z",
+      "sourceUrl": "https://soccerfull.net/schalke-04-vs-borussia-dortmund-5448.html",
+      "players": [
+        {
+          "id": "19681",
+          "type": "Full Match in ru",
+          "m3u8": "https://m1-s1001604.97bf1.com/hls/9WUjQtP2COhikHlrrihn5gYoZdM6RuNR/master.m3u8?token=8e66e5c14fa5162b09da2f860aa194ce-1798147849-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-398acf256bf4190e8bc84a2641bafcfb600f5b761a3d4c9ad7d781893513d16b"
+        }
+      ],
+      "foundAt": "2026-12-24T14:08:23Z"
+    },
+    {
+      "id": "5434",
+      "title": "Newcastle United vs Sunderland",
+      "homeTeam": "Newcastle United",
+      "awayTeam": "Sunderland",
+      "league": "Premier League",
+      "poster": "https://soccerfull.net/imgs/5434.png",
+      "matchDate": "2026-12-06T07:00:00Z",
+      "sourceUrl": "https://soccerfull.net/newcastle-united-vs-sunderland-5434.html",
+      "players": [
+        {
+          "id": "19679",
+          "type": "Full Match in ru",
+          "m3u8": "https://s9-s1001604.97bf1.com/hls/bJ6VmPEXmNST06in3KiExhgrzq7flyIM/master.m3u8?token=54e7bf61851eda41a53c3fe152c2f13a-1798150600-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-83cf19ca8190ca75ea82f9210653cd5c665d64cfcfa47da29c0f4ea03632a6e1"
+        }
+      ],
+      "foundAt": "2026-12-24T14:17:32Z"
+    },
+    {
+      "id": "5354",
+      "title": "Toulouse vs Paris Saint-Germain",
+      "homeTeam": "Toulouse",
+      "awayTeam": "Paris Saint-Germain",
+      "league": "Ligue 1",
+      "poster": "https://soccerfull.net/imgs/5354.png",
+      "matchDate": "2026-12-04T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/toulouse-vs-paris-saint-germain-5354.html",
+      "players": [
+        {
+          "id": "19575",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s501740.97bf1.com/hls/3UwPoYDbATFVgcWsz6GwVUtFCKfLD9nT/master.m3u8?token=d86ffee5c5643f02625e2f178d24091f-1798148148-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-a9122ef6e15e6d73910ee8b58aac61de5a56e8c1808b1fc77f7a60c4d0da686c"
+        }
+      ],
+      "foundAt": "2026-12-24T14:13:36Z"
+    },
+    {
+      "id": "5353",
+      "title": "Bayern München vs Paderborn",
+      "homeTeam": "Bayern München",
+      "awayTeam": "Paderborn",
+      "league": "Bundesliga",
+      "poster": "https://soccerfull.net/imgs/5353.png",
+      "matchDate": "2026-12-04T12:30:00Z",
+      "sourceUrl": "https://soccerfull.net/bayern-munchen-vs-paderborn-5353.html",
+      "players": [
+        {
+          "id": "19567",
+          "type": "Full Match in ru",
+          "m3u8": "https://s9-s1001604.97bf1.com/hls/1NWc0OljqgDbXajvQ2j1W2Vksmc6xphc/master.m3u8?token=f597704501001a34939085c7097f1a39-1798148175-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-5d5ce1b2060771c5d91e496bfa762c6f98edaa421cf58a84165452dbfe544279"
+        }
+      ],
+      "foundAt": "2026-12-24T14:08:45Z"
+    },
+    {
+      "id": "5125",
+      "title": "Brest vs Paris FC",
+      "homeTeam": "Brest",
+      "awayTeam": "Paris FC",
+      "league": "Ligue 1",
+      "poster": "https://soccerfull.net/imgs/5125.png",
+      "matchDate": "2026-11-27T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/brest-vs-paris-fc-5125.html",
+      "players": [
+        {
+          "id": "19289",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/wZf2K1iynxlNuwkXyL7Dv5uCA1vlXvl0/master.m3u8?token=e902e1bf9bfaab2f5d6da8c41bd3927b-1797735803-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-a106db30ac1aea7670ad42f841e920c06cc88351125511a04d7a0f2622f1655c"
+        }
+      ],
+      "foundAt": "2026-12-24T14:13:57Z"
+    },
+    {
+      "id": "5101",
+      "title": "Sunderland vs Jagiellonia Białystok",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Jagiellonia Białystok",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5101.png",
+      "matchDate": "2026-11-26T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/sunderland-vs-jagiellonia-bialystok-5101.html",
+      "players": [
+        {
+          "id": "19277",
+          "type": "Full Match in ru",
+          "m3u8": "https://s11-5042yyg.s1q2105.com/hls/ooD54Cxp74J5b23BRMXsU6gz9VC5aYzI/master.m3u8?token=8977608f816777bb5ee166ff94465003-1797730309-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-1e494d33c6f69184d335c30b74e751c67fe5a3e3fbf6020b42bbf76e3ff4cbbb"
+        }
+      ],
+      "foundAt": "2026-12-24T14:10:45Z"
+    },
+    {
+      "id": "5098",
+      "title": "NEC Nijmegen vs Rennes",
+      "homeTeam": "NEC Nijmegen",
+      "awayTeam": "Rennes",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5098.png",
+      "matchDate": "2026-11-26T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/nec-nijmegen-vs-rennes-5098.html",
+      "players": [
+        {
+          "id": "19235",
+          "type": "Full Match in ru",
+          "m3u8": "https://s9-s1001604.97bf1.com/hls/wRHObWA9nTkngI8f2GlGAsw9QYUOoAuQ/master.m3u8?token=e11c938e3034e95a566a8a2c44ddcfbf-1797420925-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-b11abfb0a9ea63b8ec3d14f23c187647eb70fd1a59f64115ae11f4cadca5b3c8"
+        }
+      ],
+      "foundAt": "2026-12-24T14:10:54Z"
+    },
+    {
+      "id": "5096",
+      "title": "Juventus vs Omonia Nicosia",
+      "homeTeam": "Juventus",
+      "awayTeam": "Omonia Nicosia",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5096.png",
+      "matchDate": "2026-11-26T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/juventus-vs-omonia-nicosia-5096.html",
+      "players": [
+        {
+          "id": "19257",
+          "type": "Full Match in ru",
+          "m3u8": "https://s14-s1001604.97bf1.com/hls/zB9kBBvh2wb4HplrPJJissyqgOKsZpAd/master.m3u8?token=8d6b5cbb7ee9ac90b63eedde09839386-1797586244-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-67b9a6a167eb553b4ab0d54e2f3f22edc0a15be3f48c783c881ae05f4e8b76af"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:01Z"
+    },
+    {
+      "id": "5095",
+      "title": "Hoffenheim vs Sturm Graz",
+      "homeTeam": "Hoffenheim",
+      "awayTeam": "Sturm Graz",
+      "league": "Europa League",
+      "poster": "https://soccerfull.net/imgs/5095.png",
+      "matchDate": "2026-11-26T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/hoffenheim-vs-sturm-graz-5095.html",
+      "players": [
+        {
+          "id": "19274",
+          "type": "Full Match in ru",
+          "m3u8": "https://s14-s1001604.97bf1.com/hls/HDiATFDKrHxFMYJWQJJLU9LKiiL1Jbf7/master.m3u8?token=3fbd7b1931ed4fb5e9b1c50eccd5d734-1797730323-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d44564d4c9efff6aee58daacc065a643a2d51324ace0cb256a92b2e81c2d2792"
+        }
+      ],
+      "foundAt": "2026-12-24T14:11:06Z"
+    },
+    {
+      "id": "5084",
+      "title": "Sporting CP vs Manchester United",
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Manchester United",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5084.png",
+      "matchDate": "2026-11-25T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/sporting-cp-vs-manchester-united-5084.html",
+      "players": [
+        {
+          "id": "19208",
+          "type": "Full Match in ru",
+          "m3u8": "https://s1-s501740.97bf1.com/hls/J64n9RlA9SRF4ikQFuFUQ7LPZkcAkNk0/master.m3u8?token=925519ab81a500ca799d3340ce429602-1797319297-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-c07cfbd99387ec00677f2ee9b2e8e754cb72ac76450d7e681d671604af562bf1"
+        }
+      ],
+      "foundAt": "2026-12-24T14:19:57Z"
+    },
+    {
+      "id": "5083",
+      "title": "Shakhtar Donetsk vs Fenerbahçe",
+      "homeTeam": "Shakhtar Donetsk",
+      "awayTeam": "Fenerbahçe",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5083.png",
+      "matchDate": "2026-11-25T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/shakhtar-donetsk-vs-fenerbahce-5083.html",
+      "players": [
+        {
+          "id": "19213",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/tHW8qPVOf3IutIs7YpNL6d8v5VQpIrfq/master.m3u8?token=c2b9938c5bfd31e9002102b2781bf427-1797324832-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-7d711bbd302f968d4f72f18f7286f1f3069bfdbc639effc432727e03a4dc8c61"
+        }
+      ],
+      "foundAt": "2026-12-24T14:20:02Z"
+    },
+    {
+      "id": "5082",
+      "title": "Paris Saint-Germain vs Roma",
+      "homeTeam": "Paris Saint-Germain",
+      "awayTeam": "Roma",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5082.png",
+      "matchDate": "2026-11-25T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/paris-saint-germain-vs-roma-5082.html",
+      "players": [
+        {
+          "id": "19206",
+          "type": "Full Match in ru",
+          "m3u8": "https://s1-s501740.97bf1.com/hls/TeDnHl71gJpbKchXRDKpIx2wByxzGOtp/master.m3u8?token=09a966dbb109d298f995d5e6e2155ec1-1797319310-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-840020aba237b3c4d9fb174aaa300b040a2027c094825a1d31c4cb04784c4555"
+        }
+      ],
+      "foundAt": "2026-12-24T14:20:07Z"
+    },
+    {
+      "id": "5081",
+      "title": "Lille vs Bayern München",
+      "homeTeam": "Lille",
+      "awayTeam": "Bayern München",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5081.png",
+      "matchDate": "2026-11-25T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/lille-vs-bayern-munchen-5081.html",
+      "players": [
+        {
+          "id": "19218",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s251300.s1q2105.com/hls/FAoyjJOtBcbV9tBL4hgv1fwOWo82rtly/master.m3u8?token=95462ea6874a50f7832ad735bf015001-1797407215-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-1208de52f3d483d859b007bf51607f7702e13faf8ace75cbf37328913a02ff84"
+        }
+      ],
+      "foundAt": "2026-12-24T14:20:12Z"
+    },
+    {
+      "id": "5080",
+      "title": "Inter vs VfB Stuttgart",
+      "homeTeam": "Inter",
+      "awayTeam": "VfB Stuttgart",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5080.png",
+      "matchDate": "2026-11-25T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/inter-vs-vfb-stuttgart-5080.html",
+      "players": [
+        {
+          "id": "19219",
+          "type": "Full Match in ru",
+          "m3u8": "https://s10-s251300.s1q2105.com/hls/GxEKD75z5HLU3IzDssrrDKmXNnV1acnd/master.m3u8?token=b6ba61a2849d2b47cb5ff85c7a73e36f-1797409961-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-9208f5f25a87b067ac6140cc57f41d2cee3b028cbde16d3ab4edfbbdfd14d377"
+        }
+      ],
+      "foundAt": "2026-12-24T14:20:18Z"
+    },
+    {
+      "id": "5079",
+      "title": "Club Brugge vs Liverpool",
+      "homeTeam": "Club Brugge",
+      "awayTeam": "Liverpool",
+      "league": "Champions League",
+      "poster": "https://soccerfull.net/imgs/5079.png",
+      "matchDate": "2026-11-25T13:00:00Z",
+      "sourceUrl": "https://soccerfull.net/club-brugge-vs-liverpool-5079.html",
+      "players": [
+        {
+          "id": "19210",
+          "type": "Full Match in ru",
+          "m3u8": "https://s12-s501740.s1q2105.com/hls/mvGoTXWlZSPgBjsJJftnlLX5xomSqOI7/master.m3u8?token=8672665841940d3111ac833a55ff44d6-1797324845-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d11f93ce6113c7e755642d39acfed7a60e6f7451ac1f559ad0d46fe64c6a4d42"
+        }
+      ],
+      "foundAt": "2026-12-24T14:20:23Z"
+    },
+    {
+      "id": "5043",
+      "title": "Nice vs Paris Saint-Germain",
+      "homeTeam": "Nice",
+      "awayTeam": "Paris Saint-Germain",
+      "league": "Ligue 1",
+      "poster": "https://soccerfull.net/imgs/5043.png",
+      "matchDate": "2026-11-21T09:15:00Z",
+      "sourceUrl": "https://soccerfull.net/nice-vs-paris-saint-germain-5043.html",
+      "players": [
+        {
+          "id": "18982",
+          "type": "Full Match in ru",
+          "m3u8": "https://m1-s1001604.97bf1.com/hls/R4y6bpnOe8FLJ7iykW08BKzG9DqdmM8Z/master.m3u8?token=120ba5ce20fe409ab80e6e18fdafcb0b-1797125336-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-cbd61eb071845e9f37229b1eb20f5d035f180bb29c53cfa0ef1812f625b709c9"
+        }
+      ],
+      "foundAt": "2026-12-24T14:14:15Z"
+    },
+    {
+      "id": "5021",
+      "title": "Troyes vs Le Havre",
+      "homeTeam": "Troyes",
+      "awayTeam": "Le Havre",
+      "league": "Ligue 1",
+      "poster": "https://soccerfull.net/imgs/5021.png",
+      "matchDate": "2026-11-20T12:45:00Z",
+      "sourceUrl": "https://soccerfull.net/troyes-vs-le-havre-5021.html",
+      "players": [
+        {
+          "id": "18980",
+          "type": "Full Match in ru",
+          "m3u8": "https://s1-s501740.97bf1.com/hls/mYDXqzzY1icAJZbVv2voU5hdEjZOcTTN/master.m3u8?token=f0031b9179f5ee7d6c08b91673751b1f-1797061156-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-1137f7f249e43f4d73c0e73c55c23391e57451d1ef434dcf351c97d51c9a49c3"
+        }
+      ],
+      "foundAt": "2026-12-24T14:14:24Z"
+    },
+    {
+      "id": "4952",
+      "title": "Paris Saint-Germain vs Troyes",
+      "homeTeam": "Paris Saint-Germain",
+      "awayTeam": "Troyes",
+      "league": "Ligue 1",
+      "poster": "https://soccerfull.net/imgs/4952.png",
+      "matchDate": "2026-11-07T13:05:00Z",
+      "sourceUrl": "https://soccerfull.net/paris-saint-germain-vs-troyes-4952.html",
+      "players": [
+        {
+          "id": "18744",
+          "type": "Full Match in ru",
+          "m3u8": "https://sfy-01-fr.vidsonic.net/secure/2425/eSGKebsRuUi0/video.mp4/index.m3u8?server_id=3&expires=1794148749&file_id=eSGKebsRuUi0&md5=b5e9af80a4cc9c5dcaf99b3f765e362c"
+        },
+        {
+          "id": "18748",
+          "type": "Full Match in ru",
+          "m3u8": "https://s8-s251300.s1q2105.com/hls/df4tnZLjgBjKtclDHLlmSqmdXk8lppyd/master.m3u8?token=2674f236a43b05bb970e4c88392aefaa-1796287162-2a01%3A4f9%3Ac013%3Aec20%3A%3A1-d7a5413390add62a15f0de9f337f720675ff9d5c71a00903008ff28881371a4d"
+        }
+      ],
+      "foundAt": "2026-12-24T14:14:33Z"
+    }
+  ]
 }
