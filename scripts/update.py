@@ -197,6 +197,9 @@ def collect(url):
             continue
         if not urlparse(stream).path.lower().endswith(".m3u8") or stream in seen_streams:
             continue
+        # Exclude the known non-working MP4 index stream format.
+        if urlparse(stream).path.lower().endswith(".mp4/index.m3u8"):
+            continue
         seen_streams.add(stream)
         players.append({"id": sid, "type": "Full Match in ru", "m3u8": stream})
     if not players:
