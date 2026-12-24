@@ -83,6 +83,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .garland i{width:6px;height:9px;border-radius:50%;background:var(--bulb);box-shadow:0 0 7px var(--bulb);animation:twinkle 1.8s ease-in-out infinite alternate}
 @keyframes twinkle{to{opacity:.35}}
 @media(prefers-reduced-motion:reduce){#snow{display:none}.garland i{animation:none}}
+.filter{padding:0;overflow:hidden;min-height:64px;height:64px;border:0;background:#141923;position:relative}
+.filter.active{outline:2px solid #e6eaf1;outline-offset:-2px}
+.league-button-img{width:100%;height:100%;object-fit:cover;display:block}
+.modal-league img{border:0;box-shadow:none;background:transparent}
+.modal-brand{display:flex;align-items:center;gap:8px}
+.replay-dot{width:9px;height:9px;background:#e00000;border-radius:50%;animation:replayPulse 2.5s ease-in-out infinite}
+@keyframes replayPulse{0%,100%{opacity:1;box-shadow:0 0 7px #d00000}50%{opacity:.35;box-shadow:none}}
+@media(max-width:600px){.filter{height:54px;min-height:54px}}
+@media(prefers-reduced-motion:reduce){.replay-dot{animation:none}}
 </style>
 </head>
 <body>
@@ -98,17 +107,30 @@ button{font:inherit;color:inherit;cursor:pointer}
 <footer class="footer"><span>t.me/SportKasTV</span><span id="connectionStatus">ПІДКЛЮЧЕННЯ...</span></footer>
 </div>
 <div class="modal" id="playerModal" role="dialog" aria-modal="true" aria-label="Плеєр повтору"><div class="modal-box">
-<div class="modal-header"><div class="modal-brand">KASTA SPORTS / REPLAY</div><button class="close" id="closeModal" aria-label="Закрити">×</button></div>
+<div class="modal-header"><div class="modal-brand"><span class="replay-dot" aria-hidden="true"></span>KASTA SPORTS / REPLAY</div><button class="close" id="closeModal" aria-label="Закрити">×</button></div>
 <div class="player-wrap"><iframe id="streamIframe" title="Плеєр повтору" src="about:blank" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 <div class="modal-info"><div class="modal-league" id="modalLeague"></div><div class="modal-teams" id="modalTeams"></div></div>
 </div></div>
 <script>
 const snow=document.getElementById("snow"),garland=document.getElementById("garland");
-for(let i=0;i<45;i++){const s=document.createElement("i");s.className="snowflake";const size=2+Math.random()*3;s.style.cssText="left:"+Math.random()*100+"%;width:"+size+"px;height:"+size+"px;animation-duration:"+(8+Math.random()*12)+"s;animation-delay:-"+Math.random()*20+"s";snow.append(s);}
+for(let i=0;i<45;i++){const s=document.createElement("i");s.className="snowflake";const size=1+Math.random()*1.5;s.style.cssText="left:"+Math.random()*100+"%;width:"+size+"px;height:"+size+"px;animation-duration:"+(20+Math.random()*20)+"s;animation-delay:-"+Math.random()*20+"s";snow.append(s);}
 for(let i=0;i<32;i++){const s=document.createElement("i");s.style.setProperty("--bulb",["#ff5050","#ffd275","#7bd8ff","#8ce5ac"][i%4]);s.style.animationDelay=-(i%5)*.35+"s";garland.append(s);}
 const JSON_URL="https://raw.githubusercontent.com/kasta-sports-tv/replays/main/data/matches.json";
 // Add league logos here later: "Premier League": "https://..."
-const LEAGUE_LOGOS={};
+const LEAGUES=[
+{names:["Champions League","UEFA Champions League","Ліга чемпіонів"],button:"https://s1.vcdn.biz/static/f/12438433171/image.jpg",modal:"https://storage.livescore.com/images/competition/high/2023-champions-league.png"},
+{names:["Europa League","UEFA Europa League","Ліга Європи"],button:"https://s2.vcdn.biz/static/f/12438451451/image.jpg",modal:"https://storage.livescore.com/images/competition/high/europa-league-2024.png"},
+{names:["Conference League","UEFA Conference League","UEFA Europa Conference League","Ліга конференцій"],button:"https://s4.vcdn.biz/static/f/12438469921/image.jpg",modal:"https://storage.livescore.com/images/competition/high/2023-europa-league-1.png"},
+{names:["Premier League","English Premier League","EPL","Англ. прем. ліга"],button:"https://s2.vcdn.biz/static/f/12746951291/image.jpg",modal:"https://assets.football-logos.cc/logos/england/700x700/english-premier-league--no-text-white.b239b6c2.png"},
+{names:["LaLiga","La Liga","Spanish La Liga","Ла Ліга"],button:"https://s3.vcdn.biz/static/f/12579361761/image.jpg",modal:"https://static.flashscore.com/res/image/data/QqMkp58j-reLEIqyt.png"},
+{names:["Serie A","Italian Serie A","Серія А"],button:"https://s3.vcdn.biz/static/f/12579377691/image.jpg",modal:"https://static.flashscore.com/res/image/data/MR5bDSiU-IJ2iYpX2.png"},
+{names:["Bundesliga","German Bundesliga","Бундесліга"],button:"https://s9.vcdn.biz/static/f/12746965851/image.jpg",modal:"https://static.flashscore.com/res/image/data/OK1u7OEO-f1Humc6M.png"},
+{names:["Ligue 1","French Ligue 1","Ліга 1"],button:"https://s2.vcdn.biz/static/f/12579400001/image.jpg",modal:"https://static.flashscore.com/res/image/data/MsMVZaYI-MLhl2QvU.png"},
+{names:["Coupe de France","French Cup","Кубок Франції"],button:"https://s4.vcdn.biz/static/f/13066478581/image.jpg",modal:""}
+];
+const ALL_LOGO="https://gbaike-image.cdn.bcebos.com/a5c27d1ed21b0ef41bd564d42f9c46da81cb38db90ba/a5c27d1ed21b0ef41bd564d42f9c46da81cb38db90ba_url?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXJtYXJrL3dhdGVybWFyaw,t_60,g_7,xp_5,yp_2,P_20";
+function norm(s){return String(s).toLowerCase().replace(/[^a-zа-яіїє0-9]/g,"");}
+function leagueInfo(s){const n=norm(s);return LEAGUES.find(l=>l.names.some(x=>norm(x)===n))||null;}
 const PAGE_SIZE=24;
 let allMatches=[],selectedLeague=null,page=1;
 const filters=document.getElementById("leagueFilters"),scroll=document.getElementById("matchesScroll"),modal=document.getElementById("playerModal"),iframe=document.getElementById("streamIframe");
@@ -118,10 +140,14 @@ clock();setInterval(clock,1000);
 function logo(parent,league){const src=safeUrl(LEAGUE_LOGOS[league]);if(src){const img=document.createElement("img");img.src=src;img.alt="";img.className="filter-logo";parent.append(img);}else{const el=document.createElement("span");el.className="filter-fallback";el.textContent=league?league.split(/\s+/).map(w=>w[0]).join("").slice(0,3).toUpperCase():"★";parent.append(el);}}
 function leagueOf(m){return String(m.league||"Інша ліга");}
 function buildFilters(){
- const leagues=[...new Set(allMatches.map(leagueOf))];filters.replaceChildren();
+ const available=[...new Set(allMatches.map(leagueOf))];
+ const rank=s=>{const i=LEAGUES.indexOf(leagueInfo(s));return i<0?999:i;};
+ const leagues=available.sort((a,b)=>rank(a)-rank(b));filters.replaceChildren();
  for(const league of [null,...leagues]){
   const b=document.createElement("button");b.className="filter"+(league===selectedLeague?" active":"");b.type="button";b.setAttribute("aria-pressed",String(league===selectedLeague));
-  logo(b,league);const label=document.createElement("span");label.className="filter-name";label.textContent=league||"Усе";b.append(label);
+  b.setAttribute("aria-label",league||"Усе");b.title=league||"Усе";
+  const src=league?leagueInfo(league)?.button:ALL_LOGO;
+  if(src){const img=document.createElement("img");img.src=src;img.alt="";img.className="league-button-img";img.onerror=()=>{img.remove();logo(b,league);};b.append(img);}else logo(b,league);
   b.onclick=()=>{selectedLeague=league;page=1;buildFilters();render();};filters.append(b);
  }
 }
@@ -153,7 +179,7 @@ function render(){
 function openMatch(m){
  const stream=(Array.isArray(m.players)?m.players:[]).map(p=>safeUrl(p.m3u8)).find(Boolean);
  const league=leagueOf(m),el=document.getElementById("modalLeague");el.replaceChildren();
- const badge=safeUrl(LEAGUE_LOGOS[league]);if(badge){const img=document.createElement("img");img.src=badge;img.alt="";el.append(img);}
+ const badge=safeUrl(leagueInfo(league)?.modal);if(badge){const img=document.createElement("img");img.src=badge;img.alt="";el.append(img);}
  const name=document.createElement("span");name.textContent=league;el.append(name);
  document.getElementById("modalTeams").textContent=m.homeTeam&&m.awayTeam?m.homeTeam+" — "+m.awayTeam:(m.title||"");
  if(stream){const url=new URL("play-replay.html",location.href);url.searchParams.set("url",stream);url.searchParams.set("poster",safeUrl(m.poster));iframe.src=url.href;}
