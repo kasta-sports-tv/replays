@@ -95,9 +95,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 </style>
 <style>
 html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:pan-x pan-y}
-#leagueFilters .filter{flex:0 0 58px;width:58px;height:70px;min-height:70px;padding:1px;box-sizing:border-box;overflow:hidden}
+#leagueFilters .filter{flex:0 0 58px;width:58px;height:68px;min-height:68px;padding:1px;box-sizing:border-box;overflow:hidden}
 #leagueFilters .league-button-img{width:100%;height:100%;padding:0;object-fit:contain;display:block}
-@media(max-width:600px){#leagueFilters .filter{flex-basis:50px;width:50px;height:60px;min-height:60px;padding:1px}}
+@media(max-width:600px){#leagueFilters .filter{flex-basis:50px;width:50px;height:58px;min-height:58px;padding:1px}}
 </style>
 <style>
 .matches-scroll::-webkit-scrollbar{width:8px}
@@ -114,16 +114,16 @@ html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;t
 <style>
 #leagueFilters{padding-top:6px}
 #leagueFilters .filter{transition:transform .18s ease,border-color .18s ease;transform-origin:center}
-@media(hover:hover){#leagueFilters .filter:hover{transform:scale(1.06);z-index:1}}
-#leagueFilters .filter.active{transform:scale(1.04)}
+@media(hover:hover){#leagueFilters .filter:hover{transform:scale(1.10);z-index:1}}
+#leagueFilters .filter.active{transform:scale(1.08)}
 @media(prefers-reduced-motion:reduce){#leagueFilters .filter{transition:none;transform:none!important}}
 </style>
 </head>
 <body>
-<div id="startupScreen" role="status"><div class="startup-content"><img class="startup-logo" src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/ny-name.png" alt="KASTA SPORTS"><div class="loader"></div><div class="caption">ЗАВАНТАЖЕННЯ ПОВТОРІВ</div></div></div>
+<div id="startupScreen" role="status"><div class="startup-content"><img class="startup-logo" src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/name-ny.webp" alt="KASTA SPORTS"><div class="loader"></div><div class="caption">ЗАВАНТАЖЕННЯ ПОВТОРІВ</div></div></div>
 <div id="snow" aria-hidden="true"></div>
 <div id="app">
-<header class="header"><div class="header-inner"><div class="brand"><img src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/ny-name.png" alt="KASTA SPORTS"></div><div class="header-datetime"><div class="clock" id="kyivClock">--:--</div><div class="date-label" id="todayLabel">--</div></div></div><div class="garland" id="garland" aria-hidden="true"></div></header>
+<header class="header"><div class="header-inner"><div class="brand"><img src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/name-ny.webp" alt="KASTA SPORTS"></div><div class="header-datetime"><div class="clock" id="kyivClock">--:--</div><div class="date-label" id="todayLabel">--</div></div></div><div class="garland" id="garland" aria-hidden="true"></div></header>
 <main class="main">
 <div class="league-scroller"><button class="filter-arrow" id="left" aria-label="Ліги ліворуч">‹</button><div id="leagueFilters"></div><button class="filter-arrow" id="right" aria-label="Ліги праворуч">›</button></div>
 <div class="list-header"><div class="list-title">ПОВТОРИ МАТЧІВ</div><div class="list-subtitle" id="listSubtitle"></div></div>
@@ -153,7 +153,7 @@ const LEAGUES=[
 {names:["Ligue 1","French Ligue 1","Ліга 1"],button:"https://s2.vcdn.biz/static/f/12579400001/image.jpg",modal:"https://static.flashscore.com/res/image/data/MsMVZaYI-MLhl2QvU.png"},
 {names:["Coupe de France","Coupe de France - 32nd Finals","French Cup","Кубок Франції"],button:"https://s4.vcdn.biz/static/f/13066478581/image.jpg",modal:"https://static.flashscore.com/res/image/data/Wn0Rcp7j-jkthYANf.png"}
 ];
-const ALL_LOGO="https://gbaike-image.cdn.bcebos.com/a5c27d1ed21b0ef41bd564d42f9c46da81cb38db90ba/a5c27d1ed21b0ef41bd564d42f9c46da81cb38db90ba_url?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXJtYXJrL3dhdGVybWFyaw,t_60,g_7,xp_5,yp_2,P_20";
+const ALL_LOGO="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/topleagues.webp";
 function norm(s){return String(s).toLowerCase().replace(/[^a-zа-яіїє0-9]/g,"");}
 function leagueInfo(s){const n=norm(s);return LEAGUES.find(l=>l.names.some(x=>norm(x)===n))||null;}
 const PAGE_SIZE=24;
