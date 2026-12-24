@@ -31,6 +31,7 @@ const streamUrl=validUrl(params.get("url"));
 const poster=validUrl(params.get("poster"));
 const img=document.getElementById("myImage"),spinner=document.getElementById("spinner");
 if(poster)img.src=poster;
+setTimeout(hideLoading,6000);
 let hidden=false;
 function hideLoading(){if(hidden)return;hidden=true;img.style.opacity="0";spinner.style.opacity="0";setTimeout(()=>{img.remove();spinner.remove();},800);}
 </script>
@@ -39,14 +40,8 @@ function hideLoading(){if(hidden)return;hidden=true;img.style.opacity="0";spinne
 if(streamUrl&&typeof Playerjs!=="undefined"){
  try{
   new Playerjs({id:"player",file:streamUrl,autoplay:0,lang:"en"});
-  const playerEl=document.getElementById("player");
-  let started=false;
-  const ready=()=>{if(started)return;started=true;setTimeout(hideLoading,5000);};
-  playerEl.addEventListener("playing",ready,true);
-  playerEl.addEventListener("canplay",ready,true);
-  setTimeout(hideLoading,12000);
- }catch(e){console.error(e);hideLoading();}
-}else{hideLoading();}
+ }catch(e){console.error(e);}
+}
 </script>
 <script>
 function orientFullscreen(){
