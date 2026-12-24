@@ -44,7 +44,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .match-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:5px;width:100%;aspect-ratio:16/9;min-width:0;padding:12px 9px;border:1px solid var(--border);border-radius:11px;background-color:#171c26;background-size:cover;background-position:center;overflow:hidden;text-align:center;transition:transform .2s,border-color .2s}
 .match-card:hover{border-color:var(--red);transform:translateY(-2px)}
 .card-league,.card-teams{position:relative;text-shadow:0 1px 4px #000,0 1px 8px #000}
-.card-league{font-size:12px;font-weight:800;color:#fff}
+.card-league{position:absolute;top:8px;left:9px;text-align:left;max-width:90%;font-size:12px;font-weight:800;color:#fff}
 .card-teams{font-size:15px;line-height:1.22;font-weight:900;color:#fff;overflow-wrap:anywhere}
 .pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;padding:20px 0 4px}
 .page-btn{border:1px solid var(--border);background:#171c26;border-radius:7px;min-width:34px;height:34px;padding:0 9px;font-size:13px;font-weight:800}
@@ -71,17 +71,25 @@ button{font:inherit;color:inherit;cursor:pointer}
 .clock{font-size:14px}.date-label{font-size:9px}.main{padding:10px 10px 0}
 .matches-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .match-card{padding:7px 5px;gap:3px;border-radius:8px;aspect-ratio:16/10}
-.card-league{font-size:9px}.card-teams{font-size:11px}
+.card-league{top:5px;left:6px;font-size:9px}.card-teams{font-size:11px}
 .filter{flex-basis:84px;width:84px;min-height:78px}.filter-logo,.filter-fallback{width:28px;height:28px}
 .filter-arrow{display:none}.footer{padding:7px 12px}.modal{padding:5px}.modal-box{border-radius:10px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+.snowflake{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite;opacity:.65}
+@keyframes fall{to{transform:translate(24px,110vh)}}
+.garland{height:15px;position:relative;display:flex;justify-content:space-around;align-items:flex-start;overflow:hidden;pointer-events:none;border-top:1px solid #43534b}
+.garland i{width:6px;height:9px;border-radius:50%;background:var(--bulb);box-shadow:0 0 7px var(--bulb);animation:twinkle 1.8s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.35}}
+@media(prefers-reduced-motion:reduce){#snow{display:none}.garland i{animation:none}}
 </style>
 </head>
 <body>
 <div id="startupScreen" role="status"><div class="startup-content"><img class="startup-logo" src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/ny-name.png" alt="KASTA SPORTS"><div class="loader"></div><div class="caption">ЗАВАНТАЖЕННЯ ПОВТОРІВ</div></div></div>
+<div id="snow" aria-hidden="true"></div>
 <div id="app">
-<header class="header"><div class="header-inner"><div class="brand"><img src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/ny-name.png" alt="KASTA SPORTS"></div><div class="header-datetime"><div class="clock" id="kyivClock">--:--</div><div class="date-label" id="todayLabel">--</div></div></div></header>
+<header class="header"><div class="header-inner"><div class="brand"><img src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/ny-name.png" alt="KASTA SPORTS"></div><div class="header-datetime"><div class="clock" id="kyivClock">--:--</div><div class="date-label" id="todayLabel">--</div></div></div><div class="garland" id="garland" aria-hidden="true"></div></header>
 <main class="main">
 <div class="league-scroller"><button class="filter-arrow" id="left" aria-label="Ліги ліворуч">‹</button><div id="leagueFilters"></div><button class="filter-arrow" id="right" aria-label="Ліги праворуч">›</button></div>
 <div class="list-header"><div class="list-title">ПОВТОРИ МАТЧІВ</div><div class="list-subtitle" id="listSubtitle"></div></div>
@@ -95,6 +103,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 <div class="modal-info"><div class="modal-league" id="modalLeague"></div><div class="modal-teams" id="modalTeams"></div></div>
 </div></div>
 <script>
+const snow=document.getElementById("snow"),garland=document.getElementById("garland");
+for(let i=0;i<45;i++){const s=document.createElement("i");s.className="snowflake";const size=2+Math.random()*3;s.style.cssText="left:"+Math.random()*100+"%;width:"+size+"px;height:"+size+"px;animation-duration:"+(8+Math.random()*12)+"s;animation-delay:-"+Math.random()*20+"s";snow.append(s);}
+for(let i=0;i<32;i++){const s=document.createElement("i");s.style.setProperty("--bulb",["#ff5050","#ffd275","#7bd8ff","#8ce5ac"][i%4]);s.style.animationDelay=-(i%5)*.35+"s";garland.append(s);}
 const JSON_URL="https://raw.githubusercontent.com/kasta-sports-tv/replays/main/data/matches.json";
 // Add league logos here later: "Premier League": "https://..."
 const LEAGUE_LOGOS={};
