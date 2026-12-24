@@ -121,6 +121,12 @@ def objects(value):
             yield from objects(child)
 
 
+def normalize_league(league):
+    # Keep cup rounds separate from the competition name.
+    m = re.fullmatch(r"(Coupe de France)\s*[-–—]\s*(\d+/\d+|\d+(?:st|nd|rd|th)\s+Finals?|Finals?)", league.strip(), re.I)
+    return (m.group(1), m.group(2)) if m else (league, "")
+
+
 def metadata(page, url):
     video = {}
     for tag in page.select('script[type="application/ld+json"]'):
@@ -149,6 +155,7 @@ def metadata(page, url):
         m = re.search(r"League:\s*(.+?)(?:\s+Team:|\s+TOP VIDEO|\s+You May Also Like|$)", page.get_text(" ", strip=True), re.I)
         if m:
             league = m.group(1).strip()
+    league, round_name = normalize_league(league)
     poster = video.get("thumbnailUrl", "")
     if isinstance(poster, list):
         poster = poster[0] if poster else ""
@@ -158,7 +165,7 @@ def metadata(page, url):
     return {"id": match_id(url), "title": title,
             "homeTeam": teams[0] if len(teams) == 2 else "",
             "awayTeam": teams[1] if len(teams) == 2 else "",
-            "league": league, "poster": poster if isinstance(poster, str) else "",
+            "league": league, "round": round_name, "poster": poster if isinstance(poster, str) else "",
             "matchDate": iso(dt) if dt else None, "sourceUrl": url}
 
 
