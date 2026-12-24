@@ -95,9 +95,21 @@ button{font:inherit;color:inherit;cursor:pointer}
 </style>
 <style>
 html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:pan-x pan-y}
-#leagueFilters .filter{flex:0 0 58px;width:58px;height:74px;min-height:74px;padding:2px;box-sizing:border-box;overflow:hidden}
+#leagueFilters .filter{flex:0 0 58px;width:58px;height:72px;min-height:72px;padding:1px;box-sizing:border-box;overflow:hidden}
 #leagueFilters .league-button-img{width:100%;height:100%;padding:0;object-fit:contain;display:block}
-@media(max-width:600px){#leagueFilters .filter{flex-basis:50px;width:50px;height:64px;min-height:64px;padding:2px}}
+@media(max-width:600px){#leagueFilters .filter{flex-basis:50px;width:50px;height:62px;min-height:62px;padding:1px}}
+</style>
+<style>
+.matches-scroll::-webkit-scrollbar{width:8px}
+.matches-scroll::-webkit-scrollbar-track{background:#10141c}
+.matches-scroll::-webkit-scrollbar-thumb{background:#353b49;border-radius:8px}
+.modal-box{scrollbar-width:none}
+.modal-box::-webkit-scrollbar{display:none}
+.player-wrap{overflow:hidden;flex-shrink:0}
+.player-wrap iframe{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(min-width:601px){
+.modal-box{width:min(1280px,100%,calc((100dvh - 150px) * 16 / 9));max-height:calc(100dvh - 24px);overflow:hidden}
+}
 </style>
 </head>
 <body>
@@ -132,7 +144,7 @@ const LEAGUES=[
 {names:["Serie A","Italian Serie A","Серія А"],button:"https://s3.vcdn.biz/static/f/12579377691/image.jpg",modal:"https://static.flashscore.com/res/image/data/MR5bDSiU-IJ2iYpX2.png"},
 {names:["Bundesliga","German Bundesliga","Бундесліга"],button:"https://s9.vcdn.biz/static/f/12746965851/image.jpg",modal:"https://static.flashscore.com/res/image/data/OK1u7OEO-f1Humc6M.png"},
 {names:["Ligue 1","French Ligue 1","Ліга 1"],button:"https://s2.vcdn.biz/static/f/12579400001/image.jpg",modal:"https://static.flashscore.com/res/image/data/MsMVZaYI-MLhl2QvU.png"},
-{names:["Coupe de France","French Cup","Кубок Франції"],button:"https://s4.vcdn.biz/static/f/13066478581/image.jpg",modal:"https://static.flashscore.com/res/image/data/Wn0Rcp7j-jkthYANf.png"}
+{names:["Coupe de France","Coupe de France - 32nd Finals","French Cup","Кубок Франції"],button:"https://s4.vcdn.biz/static/f/13066478581/image.jpg",modal:"https://static.flashscore.com/res/image/data/Wn0Rcp7j-jkthYANf.png"}
 ];
 const ALL_LOGO="https://gbaike-image.cdn.bcebos.com/a5c27d1ed21b0ef41bd564d42f9c46da81cb38db90ba/a5c27d1ed21b0ef41bd564d42f9c46da81cb38db90ba_url?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXJtYXJrL3dhdGVybWFyaw,t_60,g_7,xp_5,yp_2,P_20";
 function norm(s){return String(s).toLowerCase().replace(/[^a-zа-яіїє0-9]/g,"");}
