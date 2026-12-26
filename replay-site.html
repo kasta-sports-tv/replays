@@ -118,12 +118,26 @@ html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;t
 #leagueFilters .filter.active{transform:scale(1.08)}
 @media(prefers-reduced-motion:reduce){#leagueFilters .filter{transition:none;transform:none!important}}
 </style>
+<style>
+.header-actions{display:flex;align-items:center;gap:20px;flex-shrink:0}
+.home-link{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#f3f5f9;text-decoration:none;border:0;background:none;line-height:1;flex-shrink:0}
+.home-link span{font-size:9px;font-weight:800;letter-spacing:.5px}
+.home-link:hover,.home-link:focus-visible{color:var(--red)}
+.header .brand{min-width:0}
+@media(max-width:600px){
+ .header-inner{gap:6px}
+ .header-actions{gap:10px}
+ .header .brand img{height:43px;max-width:42vw;transform:none}
+ .home-link svg{width:21px;height:21px}
+ .home-link span{font-size:8px;letter-spacing:.2px}
+}
+</style>
 </head>
 <body>
 <div id="startupScreen" role="status"><div class="startup-content"><img class="startup-logo" src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/name-ny.webp" alt="KASTA SPORTS"><div class="loader"></div><div class="caption">ЗАВАНТАЖЕННЯ ПОВТОРІВ</div></div></div>
 <div id="snow" aria-hidden="true"></div>
 <div id="app">
-<header class="header"><div class="header-inner"><div class="brand"><img src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/name-ny.webp" alt="KASTA SPORTS"></div><div class="header-datetime"><div class="clock" id="kyivClock">--:--</div><div class="date-label" id="todayLabel">--</div></div></div><div class="garland" id="garland" aria-hidden="true"></div></header>
+<header class="header"><div class="header-inner"><div class="brand"><img src="https://raw.githubusercontent.com/kasta-sports-tv/iptv/main/logo/name-ny.webp" alt="KASTA SPORTS"></div><div class="header-actions"><div class="header-datetime"><div class="clock" id="kyivClock">--:--</div><div class="date-label" id="todayLabel">--</div></div><a class="home-link" href="https://kasta-sports.vercel.app/" aria-label="Головна сторінка"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h5v-7h3v7h5V9.5"/></svg><span>ГОЛОВНА</span></a></div></div><div class="garland" id="garland" aria-hidden="true"></div></header>
 <main class="main">
 <div class="league-scroller"><button class="filter-arrow" id="left" aria-label="Ліги ліворуч">‹</button><div id="leagueFilters"></div><button class="filter-arrow" id="right" aria-label="Ліги праворуч">›</button></div>
 <div class="list-header"><div class="list-title">ПОВТОРИ МАТЧІВ</div><div class="list-subtitle" id="listSubtitle"></div></div>
